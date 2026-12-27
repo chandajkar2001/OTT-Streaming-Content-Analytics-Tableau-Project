@@ -1,0 +1,996 @@
+Viewing_Session_ID,User_ID,Content_ID,Content_Title,Genre,Device,Watch_DateTime,Watch_Duration,Content_Duration,Subscription_Tier,Region,Profile_Type,Content_Release_Date
+SES-10460,USR-1071,CNT-108,Paper Hearts,Drama,Smart TV,2026-02-10 18:39:07,25.0,45.0,Standard,Asia-Pacific,Adult,2025-02-14
+SES-10284,USR-1276,CNT-114,Golden Hour,Drama,Smart TV,2026-09-08 22:11:35,53.7,98.0,Standard,North America,Adult,2024-11-28
+SES-10173,USR-1272,CNT-105,Crown of Ashes,Drama,Mobile,2026-04-01 06:26:21,39.1,62.0,Standard,Europe,Adult,2025-09-05
+SES-10047,USR-1169,CNT-114,Golden Hour,Drama,Mobile,2026-06-09 16:42:48,52.4,98.0,Basic,Asia-Pacific,Adult,2024-11-28
+SES-10220,USR-1274,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-04-30 13:32:56,33.5,50.0,Premium,Asia-Pacific,Adult,2026-05-01
+SES-10654,USR-1275,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-02-18 18:20:35,62.6,132.0,Standard,Asia-Pacific,Kids,2025-12-18
+SES-10361,USR-1039,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-01-26 12:41:28,50.1,58.0,Premium,Asia-Pacific,Adult,2025-11-15
+SES-10540,USR-1079,CNT-112,Apex Predators,Action,Smart TV,2026-05-22 21:27:10,38.1,55.0,Basic,North America,Teen,2026-03-11
+SES-10498,USR-1161,CNT-114,Golden Hour,Drama,Mobile,2026-08-03 19:12:13,59.0,98.0,Standard,North America,Adult,2024-11-28
+SES-10468,USR-1071,CNT-114,Golden Hour,Drama,Tablet,2026-03-08 15:57:28,90.3,98.0,Standard,Asia-Pacific,Adult,2024-11-28
+SES-10051,USR-1014,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-09-13 21:17:01,44.6,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10087,USR-1079,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-11-19 20:39:51,119.0,124.0,Basic,North America,Teen,2025-06-14
+SES-10954,USR-1228,CNT-105,Crown of Ashes,Drama,Smart TV,2026-06-08 14:54:27,70.5,62.0,Basic,North America,Adult,2025-09-05
+SES-10132,USR-1094,CNT-116,Rogue Protocol,Action,Smart TV,2026-02-20 17:58:55,110.2,132.0,Standard,Asia-Pacific,Adult,2025-12-18
+SES-10793,USR-1156,CNT-119,Starlight Academy,Drama,Tablet,2026-06-18 20:58:22,35.4,44.0,Basic,North America,Adult,2026-06-15
+SES-10023,USR-1196,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-05-25 09:14:30,75.1,90.0,Basic,Europe,Adult,2025-07-09
+SES-10318,USR-1180,CNT-120,Pixel Quest,Comedy,Mobile,2026-05-03 21:15:17,12.6,22.0,Standard,Asia-Pacific,Adult,2025-04-01
+SES-10601,USR-1062,CNT-119,Starlight Academy,Drama,Smart TV,2026-09-20 22:31:39,43.4,44.0,Basic,Europe,Adult,2026-06-15
+SES-10270,USR-1177,CNT-120,Pixel Quest,Comedy,Tablet,2026-07-07 09:26:58,17.0,22.0,Basic,North America,Adult,2025-04-01
+SES-10853,USR-1234,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-11-21 19:52:52,34.0,50.0,Standard,Asia-Pacific,Kids,2026-05-01
+SES-10192,USR-1032,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-07-16 12:34:09,90.8,90.0,Standard,North America,Adult,2025-07-09
+SES-10631,USR-1223,CNT-111,Culinary Trails,Documentary,Mobile,2026-09-06 18:58:22,9.5,42.0,Premium,North America,Adult,2025-05-19
+SES-10367,USR-1215,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-12-10 21:15:40,98.4,124.0,Standard,North America,Teen,2025-06-14
+SES-10178,USR-1019,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-06-04 21:11:59,24.0,22.0,Standard,Asia-Pacific,Adult,2025-04-01
+SES-10246,USR-1222,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-08-16 20:05:49,70.2,124.0,Basic,Asia-Pacific,Adult,2025-06-14
+SES-10557,USR-1250,CNT-116,Rogue Protocol,Action,Smart TV,2026-12-11 19:32:56,94.1,132.0,Standard,Europe,Adult,2025-12-18
+SES-10915,USR-1045,CNT-120,Pixel Quest,Comedy,Mobile,2026-06-03 12:20:38,13.8,22.0,Premium,Latin America,Adult,2025-04-01
+SES-10349,USR-1191,CNT-109,Office Chaos,Comedy,Smart TV,2026-10-18 08:06:32,15.9,24.0,Premium,Europe,Teen,2023-10-12
+SES-10344,USR-1101,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-08-01 20:15:09,46.1,65.0,Premium,Europe,Teen,2026-01-25
+SES-10110,USR-1159,CNT-111,Culinary Trails,Documentary,Laptop/Web,2026-11-13 18:16:02,30.3,42.0,Standard,Latin America,Adult,2025-05-19
+SES-10829,USR-1112,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-09-05 09:07:05,28.1,44.0,Basic,Asia-Pacific,Teen,2026-06-15
+SES-10607,USR-1186,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-04-11 11:16:15,32.5,50.0,Standard,North America,Kids,2026-05-01
+SES-10939,USR-1160,CNT-114,Golden Hour,Drama,Mobile,2026-02-23 21:56:38,69.7,98.0,Standard,Asia-Pacific,Teen,2024-11-28
+SES-10692,USR-1058,CNT-114,Golden Hour,Drama,Smart TV,2026-06-14 16:12:20,105.4,98.0,Standard,Europe,Teen,2024-11-28
+SES-10168,USR-1179,CNT-112,Apex Predators,Action,Mobile,2026-11-05 20:18:07,61.8,55.0,Standard,Asia-Pacific,Adult,2026-03-11
+SES-10701,USR-1035,CNT-108,Paper Hearts,Drama,Smart TV,2026-04-16 20:58:42,31.7,45.0,Standard,Europe,Adult,2025-02-14
+SES-10792,USR-1229,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-09-22 21:19:36,97.9,124.0,Basic,Europe,Adult,2025-06-14
+SES-10870,USR-1167,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-10-18 20:20:14,54.0,45.0,Standard,North America,Adult,2025-02-14
+SES-10610,USR-1118,CNT-117,Mind of a Champion,Documentary,Mobile,2026-10-07 14:15:35,92.2,90.0,Standard,Latin America,Adult,2025-07-09
+SES-10862,USR-1020,CNT-112,Apex Predators,Action,Laptop/Web,2026-10-06 18:05:40,20.7,55.0,Premium,North America,Adult,2026-03-11
+SES-10810,USR-1181,CNT-120,Pixel Quest,Comedy,Mobile,2026-11-06 14:10:02,9.4,22.0,Premium,Latin America,Adult,2025-04-01
+SES-10690,USR-1250,CNT-108,Paper Hearts,Drama,Mobile,2026-08-10 12:39:47,34.2,45.0,Standard,Europe,Adult,2025-02-14
+SES-10369,USR-1249,CNT-107,Velocity Strike,Action,Smart TV,2026-08-08 18:24:17,96.8,115.0,Standard,Latin America,Teen,2026-02-20
+SES-10296,USR-1276,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-10-01 14:36:17,71.1,124.0,Standard,North America,Adult,2025-06-14
+SES-10847,USR-1123,CNT-110,The Last Cipher,Thriller,Mobile,2026-01-25 21:41:19,79.5,110.0,Standard,Asia-Pacific,Adult,2026-04-03
+SES-10114,USR-1266,CNT-105,Crown of Ashes,Drama,Mobile,2026-02-02 20:05:27,71.3,62.0,Premium,Europe,Kids,2025-09-05
+SES-10649,USR-1102,CNT-108,Paper Hearts,Drama,Smart TV,2026-01-21 21:13:07,34.6,45.0,Standard,North America,Adult,2025-02-14
+SES-10818,USR-1226,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-03-06 12:46:53,66.0,65.0,Standard,Asia-Pacific,Kids,2026-01-25
+SES-10226,USR-1236,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-11-05 16:08:46,114.4,124.0,Standard,Asia-Pacific,Adult,2025-06-14
+SES-10301,USR-1048,CNT-108,Paper Hearts,Drama,Smart TV,2026-10-19 14:59:56,28.7,45.0,Standard,North America,Teen,2025-02-14
+SES-10908,USR-1013,CNT-108,Paper Hearts,Drama,Smart TV,2026-07-13 20:29:59,44.3,45.0,Premium,Asia-Pacific,Teen,2025-02-14
+SES-10968,USR-1193,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-01-14 04:35:42,28.1,24.0,Standard,Europe,Adult,2023-10-12
+SES-10153,USR-1188,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-03-19 19:25:32,43.6,65.0,Standard,Europe,Adult,2026-01-25
+SES-10675,USR-1131,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-06-25 17:25:00,18.1,45.0,Premium,Asia-Pacific,Adult,2025-02-14
+SES-10004,USR-1117,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-06-18 23:48:40,67.0,65.0,Standard,Europe,Kids,2026-01-25
+SES-10813,USR-1043,CNT-103,Laugh Track City,Comedy,Smart TV,2026-01-30 21:17:16,31.9,28.0,Basic,Latin America,Teen,2024-08-22
+SES-10553,USR-1185,CNT-108,Paper Hearts,Drama,Smart TV,2026-06-26 21:02:41,48.5,45.0,Basic,Asia-Pacific,Teen,2025-02-14
+SES-10612,USR-1091,CNT-109,Office Chaos,Comedy,Mobile,2026-02-22 23:54:40,15.3,24.0,Premium,North America,Adult,2023-10-12
+SES-10101,USR-1235,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-11-21 22:38:34,26.4,52.0,Premium,North America,Adult,2026-01-10
+SES-10594,USR-1235,CNT-114,Golden Hour,Drama,Smart TV,2026-08-16 21:30:07,87.6,98.0,Premium,North America,Adult,2024-11-28
+SES-10840,USR-1252,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-06-06 21:49:51,75.8,110.0,Standard,Latin America,Adult,2026-04-03
+SES-10049,USR-1080,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-03-29 21:22:54,36.8,50.0,Basic,Europe,Adult,2026-05-01
+SES-10837,USR-1133,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-01-29 07:46:16,57.8,52.0,Standard,Europe,Adult,2026-01-10
+SES-10617,USR-1102,CNT-112,Apex Predators,Action,Smart TV,2026-09-10 19:11:49,46.4,55.0,Standard,North America,Adult,2026-03-11
+SES-10494,USR-1091,CNT-114,Golden Hour,Drama,Smart TV,2026-03-09 20:08:06,61.8,98.0,Premium,North America,Adult,2024-11-28
+SES-10879,USR-1223,CNT-112,Apex Predators,Action,Mobile,2026-12-13 22:09:58,35.5,55.0,Premium,North America,Adult,2026-03-11
+SES-10900,USR-1119,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-07-21 19:26:37,57.6,90.0,Premium,North America,Kids,2025-07-09
+SES-10058,USR-1270,CNT-114,Golden Hour,Drama,Smart TV,2026-01-18 12:38:03,73.7,98.0,Standard,Europe,Adult,2024-11-28
+SES-10288,USR-1016,CNT-116,Rogue Protocol,Action,Mobile,2026-03-27 14:17:14,105.2,132.0,Basic,North America,Adult,2025-12-18
+SES-10276,USR-1095,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-09-13 17:01:47,94.9,124.0,Standard,North America,Adult,2025-06-14
+SES-10209,USR-1154,CNT-106,Wild Planet: Deep Blue,Documentary,Tablet,2026-08-05 22:56:47,41.5,48.0,Standard,North America,Adult,2024-12-01
+SES-10345,USR-1210,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-07-30 16:53:44,36.4,58.0,Basic,Europe,Teen,2025-11-15
+SES-10890,USR-1239,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-05-22 16:41:35,46.4,50.0,Standard,North America,Adult,2026-05-01
+SES-10327,USR-1275,CNT-111,Culinary Trails,Documentary,Mobile,2026-03-01 14:19:05,39.5,42.0,Standard,Asia-Pacific,Kids,2025-05-19
+SES-10835,USR-1252,CNT-120,Pixel Quest,Comedy,Mobile,2026-03-19 19:11:41,14.1,22.0,Standard,Latin America,Adult,2025-04-01
+SES-10682,USR-1049,CNT-112,Apex Predators,Action,Smart TV,2026-04-27 04:51:36,31.4,55.0,Standard,North America,Adult,2026-03-11
+SES-10926,USR-1148,CNT-108,Paper Hearts,Drama,Smart TV,2026-07-11 22:41:15,21.8,45.0,Premium,Europe,Kids,2025-02-14
+SES-10886,USR-1190,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-10-01 19:55:40,61.3,50.0,Premium,Asia-Pacific,Teen,2026-05-01
+SES-10137,USR-1022,CNT-117,Mind of a Champion,Documentary,Mobile,2026-01-12 08:41:49,40.9,90.0,Standard,Asia-Pacific,Teen,2025-07-09
+SES-10936,USR-1084,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-03-02 18:53:12,32.2,52.0,Standard,North America,Teen,2026-01-10
+SES-10736,USR-1159,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-06-23 14:11:07,55.5,65.0,Standard,Latin America,Adult,2026-01-25
+SES-10515,USR-1270,CNT-105,Crown of Ashes,Drama,Smart TV,2026-03-13 18:50:32,43.0,62.0,Standard,Europe,Adult,2025-09-05
+SES-10563,USR-1265,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-08-21 23:40:01,20.9,22.0,Premium,Asia-Pacific,Adult,2025-04-01
+SES-10924,USR-1155,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-04-29 18:47:29,59.9,90.0,Standard,North America,Adult,2025-07-09
+SES-10351,USR-1134,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-11-08 16:53:47,43.5,49.0,Standard,Europe,Adult,2025-10-30
+SES-10085,USR-1152,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-02-09 18:34:53,49.1,90.0,Standard,North America,Adult,2025-07-09
+SES-10155,USR-1264,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-08-27 15:25:39,22.7,28.0,Standard,Latin America,Adult,2024-08-22
+SES-10584,USR-1197,CNT-119,Starlight Academy,Drama,Mobile,2026-06-05 19:33:18,50.6,44.0,Standard,North America,Teen,2026-06-15
+SES-10302,USR-1250,CNT-107,Velocity Strike,Action,Smart TV,2026-01-01 21:54:46,80.1,115.0,Standard,Europe,Adult,2026-02-20
+SES-10704,USR-1046,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-07-14 22:35:59,36.9,124.0,Standard,North America,Teen,2025-06-14
+SES-10064,USR-1088,CNT-116,Rogue Protocol,Action,Smart TV,2026-08-29 18:44:58,73.5,132.0,Premium,Europe,Adult,2025-12-18
+SES-10779,USR-1240,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-05-01 20:45:49,32.8,52.0,Standard,North America,Adult,2026-01-10
+SES-10225,USR-1173,CNT-105,Crown of Ashes,Drama,Laptop/Web,2026-11-16 18:46:41,38.9,62.0,Standard,North America,Adult,2025-09-05
+SES-10615,USR-1050,CNT-109,Office Chaos,Comedy,Mobile,2026-05-10 13:23:35,27.6,24.0,Premium,North America,Adult,2023-10-12
+SES-10783,USR-1145,CNT-116,Rogue Protocol,Action,Smart TV,2026-08-23 19:32:06,119.3,132.0,Basic,Latin America,Adult,2025-12-18
+SES-10705,USR-1021,CNT-105,Crown of Ashes,Drama,Laptop/Web,2026-07-25 15:31:25,22.7,62.0,Premium,Asia-Pacific,Adult,2025-09-05
+SES-10309,USR-1185,CNT-105,Crown of Ashes,Drama,Smart TV,2026-05-25 20:41:10,58.3,62.0,Basic,Asia-Pacific,Teen,2025-09-05
+SES-10984,USR-1108,CNT-107,Velocity Strike,Action,Laptop/Web,2026-01-30 19:19:32,83.8,115.0,Premium,Asia-Pacific,Teen,2026-02-20
+SES-10125,USR-1228,CNT-120,Pixel Quest,Comedy,Mobile,2026-11-11 20:54:20,17.5,22.0,Basic,North America,Adult,2025-04-01
+SES-10133,USR-1064,CNT-111,Culinary Trails,Documentary,Mobile,2026-04-29 11:20:59,16.1,42.0,Standard,Europe,Adult,2025-05-19
+SES-10887,USR-1171,CNT-111,Culinary Trails,Documentary,Tablet,2026-04-26 17:17:44,37.0,42.0,Basic,North America,Teen,2025-05-19
+SES-10950,USR-1095,CNT-109,Office Chaos,Comedy,Mobile,2026-02-11 11:22:24,17.1,24.0,Standard,North America,Adult,2023-10-12
+SES-10502,USR-1274,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-11-26 17:00:33,59.5,48.0,Premium,Asia-Pacific,Adult,2024-12-01
+SES-10231,USR-1272,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-07-28 23:01:32,36.7,65.0,Standard,Europe,Adult,2026-01-25
+SES-10587,USR-1087,CNT-114,Golden Hour,Drama,Smart TV,2026-05-20 13:00:10,70.5,98.0,Standard,Latin America,Teen,2024-11-28
+SES-10075,USR-1097,CNT-107,Velocity Strike,Action,Smart TV,2026-07-04 18:03:28,28.0,115.0,Standard,North America,Adult,2026-02-20
+SES-10417,USR-1252,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-09-23 08:55:14,56.9,49.0,Standard,Latin America,Adult,2025-10-30
+SES-10575,USR-1004,CNT-112,Apex Predators,Action,Smart TV,2026-02-15 18:24:41,55.1,55.0,Basic,North America,Adult,2026-03-11
+SES-10806,USR-1270,CNT-120,Pixel Quest,Comedy,Smart TV,2026-10-19 20:29:33,16.5,22.0,Standard,Europe,Adult,2025-04-01
+SES-10490,USR-1111,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-10-31 12:21:06,22.8,24.0,Premium,North America,Teen,2023-10-12
+SES-10465,USR-1052,CNT-119,Starlight Academy,Drama,Mobile,2026-09-08 13:18:16,27.4,44.0,Standard,North America,Adult,2026-06-15
+SES-10716,USR-1141,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-03-14 09:11:01,124.6,124.0,Standard,Asia-Pacific,Adult,2025-06-14
+SES-10805,USR-1189,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-07-07 22:05:09,17.8,28.0,Premium,Asia-Pacific,Adult,2024-08-22
+SES-10082,USR-1169,CNT-117,Mind of a Champion,Documentary,Tablet,2026-09-18 20:47:43,74.3,90.0,Basic,Asia-Pacific,Adult,2025-07-09
+SES-10811,USR-1156,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-08-07 13:40:30,39.2,65.0,Basic,North America,Adult,2026-01-25
+SES-10787,USR-1279,CNT-114,Golden Hour,Drama,Tablet,2026-03-09 20:04:47,92.1,98.0,Premium,Europe,Adult,2024-11-28
+SES-10116,USR-1229,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-06-15 11:28:22,36.3,50.0,Basic,Europe,Adult,2026-05-01
+SES-10523,USR-1004,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-03-23 20:49:13,29.0,50.0,Basic,North America,Adult,2026-05-01
+SES-10139,USR-1280,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-04-28 18:51:51,41.0,48.0,Basic,Europe,Kids,2024-12-01
+SES-10130,USR-1270,CNT-108,Paper Hearts,Drama,Tablet,2026-06-09 21:04:08,27.9,45.0,Standard,Europe,Adult,2025-02-14
+SES-10585,USR-1030,CNT-119,Starlight Academy,Drama,Smart TV,2026-11-15 11:31:28,37.8,44.0,Standard,North America,Adult,2026-06-15
+SES-10267,USR-1205,CNT-120,Pixel Quest,Comedy,Smart TV,2026-05-09 22:27:06,25.9,22.0,Standard,Europe,Adult,2025-04-01
+SES-10127,USR-1090,CNT-116,Rogue Protocol,Action,Smart TV,2026-07-17 12:12:50,79.5,132.0,Premium,Asia-Pacific,Adult,2025-12-18
+SES-10462,USR-1104,CNT-107,Velocity Strike,Action,Mobile,2026-06-09 14:02:35,75.8,115.0,Premium,Latin America,Adult,2026-02-20
+SES-10801,USR-1213,CNT-118,Midnight Express 99,Thriller,Mobile,2026-12-14 21:38:59,43.3,,Basic,North America,Adult,2025-10-30
+SES-10655,USR-1178,CNT-116,Rogue Protocol,Action,Smart TV,2026-06-20 20:01:44,165.0,132.0,Standard,Europe,Adult,2025-12-18
+SES-10944,USR-1023,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-09-17 00:06:50,41.5,52.0,Basic,North America,Adult,2026-01-10
+SES-10897,USR-1142,CNT-103,Laugh Track City,Comedy,Mobile,2026-02-27 18:55:13,17.0,28.0,Standard,Europe,Adult,2024-08-22
+SES-10454,USR-1097,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-11-12 17:14:14,106.8,124.0,Standard,North America,Adult,2025-06-14
+SES-10263,USR-1217,CNT-116,Rogue Protocol,Action,Mobile,2026-01-29 17:38:30,10.6,132.0,Standard,Europe,Adult,2025-12-18
+SES-10435,USR-1164,CNT-114,Golden Hour,Drama,Smart TV,2026-10-08 03:31:18,112.8,98.0,Standard,North America,Adult,2024-11-28
+SES-10357,USR-1203,CNT-111,Culinary Trails,Documentary,Smart TV,2026-09-20 14:52:11,34.3,42.0,Standard,Asia-Pacific,Adult,2025-05-19
+SES-10391,USR-1116,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-01-29 21:02:18,77.2,124.0,Premium,Latin America,Adult,2025-06-14
+SES-10910,USR-1243,CNT-119,Starlight Academy,Drama,Smart TV,2026-10-20 23:36:42,55.0,44.0,Standard,North America,Adult,2026-06-15
+SES-10665,USR-1114,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-01-28 01:58:13,23.6,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10007,USR-1093,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-01-31 19:24:39,129.6,124.0,Basic,Europe,Adult,2025-06-14
+SES-10636,USR-1211,CNT-118,Midnight Express 99,Thriller,Laptop/Web,2026-06-19 17:10:45,16.8,49.0,Premium,Europe,Adult,2025-10-30
+SES-10542,USR-1069,CNT-114,Golden Hour,Drama,Smart TV,2026-05-09 21:29:28,56.0,98.0,Standard,North America,Adult,2024-11-28
+SES-10955,USR-1036,CNT-119,Starlight Academy,Drama,Smart TV,2026-11-08 18:43:23,35.3,44.0,Standard,North America,Adult,2026-06-15
+SES-10596,USR-1181,CNT-111,Culinary Trails,Documentary,Smart TV,2026-01-04 20:16:15,29.7,42.0,Premium,Latin America,Adult,2025-05-19
+SES-10041,USR-1034,CNT-103,Laugh Track City,Comedy,Smart TV,2026-08-31 19:35:45,27.5,28.0,Premium,North America,Teen,2024-08-22
+SES-10979,USR-1106,CNT-107,Velocity Strike,Action,Smart TV,2026-07-15 21:42:21,54.2,115.0,Premium,Europe,Adult,2026-02-20
+SES-10639,USR-1036,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-04-23 09:29:39,40.6,124.0,Standard,North America,Adult,2025-06-14
+SES-10308,USR-1068,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-04-28 11:59:56,33.8,49.0,Premium,Asia-Pacific,Adult,2025-10-30
+SES-10018,USR-1103,CNT-103,Laugh Track City,Comedy,Mobile,2026-07-29 21:23:33,20.4,28.0,Standard,Latin America,Teen,2024-08-22
+SES-10457,USR-1025,CNT-114,Golden Hour,Drama,Smart TV,2026-09-11 21:03:44,78.1,98.0,Premium,North America,Adult,2024-11-28
+SES-10836,USR-1074,CNT-111,Culinary Trails,Documentary,Tablet,2026-06-17 12:41:06,33.4,42.0,Standard,Latin America,Adult,2025-05-19
+SES-10373,USR-1113,CNT-112,Apex Predators,Action,Tablet,2026-11-06 16:59:53,59.9,55.0,Basic,Asia-Pacific,Adult,2026-03-11
+SES-10519,USR-1125,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-09-23 21:24:58,16.8,22.0,Premium,Asia-Pacific,Adult,2025-04-01
+SES-10861,USR-1074,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-07-23 17:15:11,35.0,50.0,Standard,Latin America,Adult,2026-05-01
+SES-10549,USR-1123,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-11-10 23:43:10,,90.0,Standard,Asia-Pacific,Adult,2025-07-09
+SES-10815,USR-1078,CNT-114,Golden Hour,Drama,Mobile,2026-05-24 21:16:50,89.0,98.0,Basic,Europe,Adult,2024-11-28
+SES-10426,USR-1146,CNT-101,The Silent Meridian,Sci-Fi,Tablet,2026-01-20 11:36:49,62.0,58.0,Basic,North America,Teen,2025-11-15
+SES-10019,USR-1140,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-04-10 22:30:51,55.8,90.0,Standard,Asia-Pacific,Adult,2025-07-09
+SES-10033,USR-1107,CNT-112,Apex Predators,Action,Smart TV,2026-11-12 21:21:49,44.9,55.0,Basic,Latin America,Teen,2026-03-11
+SES-10054,USR-1111,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-06-26 15:23:19,39.9,45.0,Premium,North America,Teen,2025-02-14
+SES-10715,USR-1075,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-10-25 15:26:26,52.8,65.0,Standard,Asia-Pacific,Adult,2026-01-25
+SES-10499,USR-1149,CNT-114,Golden Hour,Drama,Tablet,2026-09-19 10:45:41,51.9,98.0,Premium,Asia-Pacific,Adult,2024-11-28
+SES-10237,USR-1223,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-05-09 19:54:06,12.7,50.0,Premium,North America,Adult,2026-05-01
+SES-10408,USR-1217,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-09-23 17:52:40,41.0,52.0,Standard,Europe,Adult,2026-01-10
+SES-10517,USR-1170,CNT-108,Paper Hearts,Drama,Mobile,2026-03-26 22:39:33,34.9,45.0,Standard,North America,Adult,2025-02-14
+SES-10254,USR-1040,CNT-108,Paper Hearts,Drama,Mobile,2026-04-06 20:31:38,40.9,45.0,Standard,Asia-Pacific,Adult,2025-02-14
+SES-10893,USR-1217,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-01-25 16:28:31,44.0,48.0,Standard,Europe,Adult,2024-12-01
+SES-10079,USR-1172,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-02-06 19:24:18,43.7,52.0,Standard,Asia-Pacific,Teen,2026-01-10
+SES-10438,USR-1184,CNT-110,The Last Cipher,Thriller,Mobile,2026-11-25 11:42:56,33.5,110.0,Basic,Asia-Pacific,Adult,2026-04-03
+SES-10561,USR-1211,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-01-17 10:37:10,51.3,58.0,Premium,Europe,Adult,2025-11-15
+SES-10043,USR-1111,CNT-109,Office Chaos,Comedy,Mobile,2026-12-11 13:21:52,14.9,24.0,Premium,North America,Teen,2023-10-12
+SES-10466,USR-1052,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-12-06 05:18:23,61.8,90.0,Standard,North America,Adult,2025-07-09
+SES-10724,USR-1269,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-10-01 21:33:06,41.8,50.0,Standard,North America,Adult,2026-05-01
+SES-10028,USR-1251,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-04-19 04:23:13,37.2,50.0,Standard,Latin America,Adult,2026-05-01
+SES-10681,USR-1248,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-11-17 22:44:36,113.2,124.0,Premium,North America,Adult,2025-06-14
+SES-10771,USR-1160,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-03-23 15:12:18,48.8,50.0,Standard,Asia-Pacific,Teen,2026-05-01
+SES-10026,USR-1060,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-12-11 18:24:29,43.9,,Standard,Europe,Adult,2026-01-10
+SES-10896,USR-1235,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-06-01 22:18:04,50.1,52.0,Premium,North America,Adult,2026-01-10
+SES-10545,USR-1039,CNT-118,Midnight Express 99,Thriller,Mobile,2026-11-26 18:01:52,3.9,49.0,Premium,Asia-Pacific,Adult,2025-10-30
+SES-10272,USR-1106,CNT-111,Culinary Trails,Documentary,Mobile,2026-05-16 18:28:46,12.2,42.0,Premium,Europe,Adult,2025-05-19
+SES-10972,USR-1194,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-05-17 20:18:20,33.5,50.0,Premium,North America,Teen,2026-05-01
+SES-10135,USR-1141,CNT-103,Laugh Track City,Comedy,Mobile,2026-04-28 19:05:32,11.8,28.0,Standard,Asia-Pacific,Adult,2024-08-22
+SES-10106,USR-1035,CNT-107,Velocity Strike,Action,Mobile,2026-10-12 20:06:49,86.4,115.0,Standard,Europe,Adult,2026-02-20
+SES-10008,USR-1255,CNT-119,Starlight Academy,Drama,Mobile,2026-02-25 13:40:16,37.0,44.0,Premium,North America,Adult,2026-06-15
+SES-10746,USR-1150,CNT-110,The Last Cipher,Thriller,Mobile,2026-02-17 20:17:21,51.5,110.0,Standard,Asia-Pacific,Adult,2026-04-03
+SES-10293,USR-1225,CNT-118,Midnight Express 99,Thriller,Laptop/Web,2026-02-15 20:15:13,29.3,49.0,Premium,North America,Adult,2025-10-30
+SES-10974,USR-1175,CNT-108,Paper Hearts,Drama,Smart TV,2026-06-16 16:22:26,30.4,45.0,Standard,Asia-Pacific,Adult,2025-02-14
+SES-10859,USR-1009,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-02-01 00:11:59,34.2,49.0,Premium,North America,Adult,2025-10-30
+SES-10683,USR-1029,CNT-119,Starlight Academy,Drama,Smart TV,2026-05-10 16:52:27,31.0,44.0,Standard,North America,Kids,2026-06-15
+SES-10320,USR-1014,CNT-117,Mind of a Champion,Documentary,Mobile,2026-09-13 21:13:33,55.6,90.0,Standard,Asia-Pacific,Adult,2025-07-09
+SES-10777,USR-1229,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-05-02 15:12:45,28.3,50.0,Basic,Europe,Adult,2026-05-01
+SES-10633,USR-1006,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-11-13 20:08:22,45.5,58.0,Standard,North America,Adult,2025-11-15
+SES-10559,USR-1186,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-11-14 09:14:26,41.7,50.0,Standard,North America,Kids,2026-05-01
+SES-10833,USR-1166,CNT-105,Crown of Ashes,Drama,Smart TV,2026-10-31 07:49:03,37.1,62.0,Standard,Europe,Adult,2025-09-05
+SES-10259,USR-1125,CNT-107,Velocity Strike,Action,Smart TV,2026-04-19 21:25:23,105.5,115.0,Premium,Asia-Pacific,Adult,2026-02-20
+SES-10421,USR-1207,CNT-103,Laugh Track City,Comedy,Smart TV,2026-11-27 18:36:01,35.0,28.0,Premium,North America,Adult,2024-08-22
+SES-10120,USR-1017,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-09-21 17:23:23,41.9,50.0,Standard,Europe,Adult,2026-05-01
+SES-10289,USR-1087,CNT-116,Rogue Protocol,Action,Mobile,2026-08-08 20:49:31,95.1,132.0,Standard,Latin America,Teen,2025-12-18
+SES-10081,USR-1201,CNT-103,Laugh Track City,Comedy,Smart TV,2026-10-03 22:19:35,21.6,28.0,Basic,Asia-Pacific,Adult,2024-08-22
+SES-10212,USR-1276,CNT-110,The Last Cipher,Thriller,Smart TV,2026-11-26 13:54:45,117.7,110.0,Standard,North America,Adult,2026-04-03
+SES-10953,USR-1043,CNT-107,Velocity Strike,Action,Laptop/Web,2026-02-14 16:29:38,50.6,115.0,Basic,Latin America,Teen,2026-02-20
+SES-10200,USR-1042,CNT-114,Golden Hour,Drama,Laptop/Web,2026-09-15 21:08:41,45.6,98.0,Standard,North America,Adult,2024-11-28
+SES-10855,USR-1206,CNT-107,Velocity Strike,Action,Laptop/Web,2026-09-23 19:08:20,124.3,115.0,Standard,Asia-Pacific,Adult,2026-02-20
+SES-10703,USR-1261,CNT-120,Pixel Quest,Comedy,Mobile,2026-02-08 22:31:55,10.4,22.0,Premium,Europe,Adult,2025-04-01
+SES-10597,USR-1205,CNT-114,Golden Hour,Drama,Smart TV,2026-11-15 15:35:59,74.5,98.0,Standard,Europe,Adult,2024-11-28
+SES-10937,USR-1270,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-10-04 19:48:51,53.6,90.0,Standard,Europe,Adult,2025-07-09
+SES-10634,USR-1274,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-07-11 22:30:19,42.1,58.0,Premium,Asia-Pacific,Adult,2025-11-15
+SES-10678,USR-1262,CNT-112,Apex Predators,Action,Smart TV,2026-08-10 10:02:29,66.3,55.0,Standard,North America,Teen,2026-03-11
+SES-10583,USR-1223,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-04-13 12:05:38,49.9,52.0,Premium,North America,Adult,2026-01-10
+SES-10738,USR-1279,CNT-117,Mind of a Champion,Documentary,Mobile,2026-08-25 21:15:13,80.6,90.0,Premium,Europe,Adult,2025-07-09
+SES-10880,USR-1003,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-01-18 05:30:46,46.1,45.0,Premium,North America,Adult,2025-02-14
+SES-10422,USR-1103,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-04-07 04:03:58,108.6,90.0,Standard,Latin America,Teen,2025-07-09
+SES-10469,USR-1138,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-02-06 16:21:11,34.5,49.0,Premium,Asia-Pacific,Adult,2025-10-30
+SES-10375,USR-1015,CNT-114,Golden Hour,Drama,Mobile,2026-05-17 22:36:09,112.7,98.0,Basic,North America,Adult,2024-11-28
+SES-10016,USR-1071,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-09-01 19:19:50,25.5,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10814,USR-1144,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-04-10 01:07:38,41.4,48.0,Premium,North America,Adult,2024-12-01
+SES-10215,USR-1190,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-10-09 21:03:17,39.0,52.0,Premium,Asia-Pacific,Teen,2026-01-10
+SES-10412,USR-1052,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-08-07 20:50:18,20.7,44.0,Standard,North America,Adult,2026-06-15
+SES-10102,USR-1264,CNT-112,Apex Predators,Action,Mobile,2026-10-07 10:27:00,30.0,55.0,Standard,Latin America,Adult,2026-03-11
+SES-10865,USR-1107,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-03-17 09:09:43,28.5,48.0,Basic,Latin America,Teen,2024-12-01
+SES-10878,USR-1237,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-10-11 17:55:15,41.7,48.0,Standard,North America,Adult,2024-12-01
+SES-10520,USR-1059,CNT-108,Paper Hearts,Drama,Mobile,2026-07-29 20:01:58,37.7,45.0,Premium,North America,Adult,2025-02-14
+SES-10581,USR-1206,CNT-116,Rogue Protocol,Action,Mobile,2026-11-08 19:44:43,97.0,132.0,Standard,Asia-Pacific,Adult,2025-12-18
+SES-10803,USR-1096,CNT-109,Office Chaos,Comedy,Smart TV,2026-01-03 19:54:46,20.2,24.0,Premium,Asia-Pacific,Adult,2023-10-12
+SES-10031,USR-1047,CNT-114,Golden Hour,Drama,Laptop/Web,2026-09-07 19:01:03,58.4,98.0,Premium,North America,Adult,2024-11-28
+SES-10871,USR-1167,CNT-105,Crown of Ashes,Drama,Smart TV,2026-04-03 20:55:12,48.4,62.0,Standard,North America,Adult,2025-09-05
+SES-10268,USR-1133,CNT-105,Crown of Ashes,Drama,Mobile,2026-10-18 18:37:44,18.1,62.0,Standard,Europe,Adult,2025-09-05
+SES-10144,USR-1197,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-06-12 13:55:57,42.2,49.0,Standard,North America,Teen,2025-10-30
+SES-10260,USR-1103,CNT-112,Apex Predators,Action,Smart TV,2026-07-31 11:49:35,54.5,55.0,Standard,Latin America,Teen,2026-03-11
+SES-10743,USR-1146,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-09-26 20:36:50,24.7,50.0,Basic,North America,Teen,2026-05-01
+SES-10624,USR-1129,CNT-119,Starlight Academy,Drama,Smart TV,2026-09-30 20:13:10,49.1,44.0,Standard,North America,Adult,2026-06-15
+SES-10965,USR-1267,CNT-116,Rogue Protocol,Action,Mobile,2026-11-04 18:18:42,82.8,132.0,Standard,Asia-Pacific,Adult,2025-12-18
+SES-10376,USR-1097,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-11-11 21:31:34,58.6,90.0,Standard,North America,Adult,2025-07-09
+SES-10572,USR-1247,CNT-116,Rogue Protocol,Action,Tablet,2026-05-29 16:51:47,150.8,132.0,Standard,North America,Adult,2025-12-18
+SES-10065,USR-1224,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-04-05 17:25:33,89.9,90.0,Standard,Europe,Teen,2025-07-09
+SES-10442,USR-1061,CNT-110,The Last Cipher,Thriller,Smart TV,2026-12-03 19:37:39,89.4,110.0,Premium,Asia-Pacific,Kids,2026-04-03
+SES-10214,USR-1199,CNT-105,Crown of Ashes,Drama,Mobile,2026-03-20 15:05:59,50.4,62.0,Standard,Latin America,Adult,2025-09-05
+SES-10589,USR-1008,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-01-27 22:35:18,61.1,65.0,Standard,North America,Adult,2026-01-25
+SES-10876,USR-1152,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-11-03 21:39:57,60.7,50.0,Standard,North America,Adult,2026-05-01
+SES-10730,USR-1202,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-06-25 02:29:37,24.9,45.0,Premium,Asia-Pacific,Adult,2025-02-14
+SES-10713,USR-1221,CNT-120,Pixel Quest,Comedy,Tablet,2026-10-27 10:59:36,13.4,22.0,Standard,North America,Kids,2025-04-01
+SES-10521,USR-1192,CNT-111,Culinary Trails,Documentary,Laptop/Web,2026-07-17 17:02:18,14.3,42.0,Premium,North America,Teen,2025-05-19
+SES-10883,USR-1112,CNT-103,Laugh Track City,Comedy,Mobile,2026-04-25 13:05:01,14.8,28.0,Basic,Asia-Pacific,Teen,2024-08-22
+SES-10722,USR-1167,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-12-11 13:25:49,21.7,49.0,Standard,North America,Adult,2025-10-30
+SES-10989,USR-1031,CNT-111,Culinary Trails,Documentary,Laptop/Web,2026-05-22 18:15:09,28.9,42.0,Basic,Asia-Pacific,Teen,2025-05-19
+SES-10385,USR-1017,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-05-04 22:39:14,57.1,124.0,Standard,Europe,Adult,2025-06-14
+SES-10295,USR-1106,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-11-09 07:22:34,80.9,90.0,Premium,Europe,Adult,2025-07-09
+SES-10126,USR-1034,CNT-111,Culinary Trails,Documentary,Mobile,2026-04-23 21:54:10,48.3,42.0,Premium,North America,Teen,2025-05-19
+SES-10789,USR-1091,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-06-07 07:06:43,34.7,48.0,Premium,North America,Adult,2024-12-01
+SES-10758,USR-1275,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-06-29 21:26:59,34.5,44.0,Standard,Asia-Pacific,Kids,2026-06-15
+SES-10857,USR-1213,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-05-24 19:28:15,67.0,124.0,Basic,North America,Adult,2025-06-14
+SES-10436,USR-1215,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-10-14 04:45:36,34.1,45.0,Standard,North America,Teen,2025-02-14
+SES-10390,USR-1212,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-05-28 16:24:06,66.2,110.0,Basic,North America,Adult,2026-04-03
+SES-10603,USR-1141,CNT-110,The Last Cipher,Thriller,Smart TV,2026-10-24 22:17:25,111.2,110.0,Standard,Asia-Pacific,Adult,2026-04-03
+SES-10175,USR-1244,CNT-110,The Last Cipher,Thriller,Smart TV,2026-03-19 20:18:20,96.9,110.0,Premium,Europe,Adult,2026-04-03
+SES-10378,USR-1001,CNT-107,Velocity Strike,Action,Mobile,2026-08-27 12:08:21,80.0,115.0,Standard,North America,Adult,2026-02-20
+SES-10397,USR-1252,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-05-21 00:05:18,40.8,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10907,USR-1177,CNT-103,Laugh Track City,Comedy,Smart TV,2026-06-24 18:10:34,14.6,28.0,Basic,North America,Adult,2024-08-22
+SES-10645,USR-1129,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-11-18 01:49:45,68.9,90.0,Standard,North America,Adult,2025-07-09
+SES-10108,USR-1238,CNT-120,Pixel Quest,Comedy,Smart TV,2026-07-05 19:51:08,18.9,22.0,Standard,Latin America,Adult,2025-04-01
+SES-10568,USR-1259,CNT-114,Golden Hour,Drama,Mobile,2026-11-17 10:06:11,39.0,98.0,Standard,North America,Kids,2024-11-28
+SES-10147,USR-1259,CNT-109,Office Chaos,Comedy,Smart TV,2026-04-04 12:22:03,13.1,24.0,Standard,North America,Kids,2023-10-12
+SES-10611,USR-1196,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-11-07 22:09:30,111.2,124.0,Basic,Europe,Adult,2025-06-14
+SES-10768,USR-1106,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-06-28 16:55:33,78.6,65.0,Premium,Europe,Adult,2026-01-25
+SES-10273,USR-1164,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-01-18 21:07:01,53.0,52.0,Standard,North America,Adult,2026-01-10
+SES-10306,USR-1025,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-09-01 21:29:01,49.1,58.0,Premium,North America,Adult,2025-11-15
+SES-10481,USR-1194,CNT-108,Paper Hearts,Drama,Mobile,2026-04-02 08:28:51,27.8,45.0,Premium,North America,Teen,2025-02-14
+SES-10358,USR-1208,CNT-118,Midnight Express 99,Thriller,Mobile,2026-08-04 20:15:06,28.3,49.0,Basic,North America,Adult,2025-10-30
+SES-10846,USR-1225,CNT-115,Standup Live: Unfiltered,Comedy,Tablet,2026-02-24 04:01:46,55.8,65.0,Premium,North America,Adult,2026-01-25
+SES-10333,USR-1138,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-02-15 20:01:21,49.3,65.0,Premium,Asia-Pacific,Adult,2026-01-25
+SES-10778,USR-1274,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-10-21 20:36:08,39.8,52.0,Premium,Asia-Pacific,Adult,2026-01-10
+SES-10726,USR-1199,CNT-111,Culinary Trails,Documentary,Mobile,2026-09-02 22:12:18,25.4,42.0,Standard,Latin America,Adult,2025-05-19
+SES-10514,USR-1155,CNT-110,The Last Cipher,Thriller,Mobile,2026-08-11 19:04:50,46.5,110.0,Standard,North America,Adult,2026-04-03
+SES-10693,USR-1013,CNT-116,Rogue Protocol,Action,Tablet,2026-03-07 23:39:52,63.4,132.0,Premium,Asia-Pacific,Teen,2025-12-18
+SES-10913,USR-1168,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-09-07 12:33:14,46.4,58.0,Basic,Europe,Adult,2025-11-15
+SES-10370,USR-1164,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-01-12 22:49:17,32.5,50.0,Standard,North America,Adult,2026-05-01
+SES-10136,USR-1079,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-08-31 20:38:21,137.9,124.0,Basic,North America,Teen,2025-06-14
+SES-10620,USR-1216,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-08-11 17:58:04,43.5,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10371,USR-1242,CNT-111,Culinary Trails,Documentary,Smart TV,2026-10-25 19:14:10,34.7,42.0,Standard,Latin America,Kids,2025-05-19
+SES-10248,USR-1079,CNT-115,Standup Live: Unfiltered,Comedy,Tablet,2026-05-03 16:05:00,37.9,65.0,Basic,North America,Teen,2026-01-25
+SES-10552,USR-1119,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-05-24 13:42:13,31.8,52.0,Premium,North America,Kids,2026-01-10
+SES-10300,USR-1073,CNT-112,Apex Predators,Action,Smart TV,2026-04-15 19:24:28,52.7,55.0,Standard,Asia-Pacific,Adult,2026-03-11
+SES-10753,USR-1213,CNT-108,Paper Hearts,Drama,Smart TV,2026-05-10 16:51:40,27.2,45.0,Basic,North America,Adult,2025-02-14
+SES-10374,USR-1089,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-08-19 15:47:44,127.8,124.0,Premium,Asia-Pacific,Adult,2025-06-14
+SES-10986,USR-1233,CNT-114,Golden Hour,Drama,Mobile,2026-08-01 11:01:40,35.3,98.0,Standard,Latin America,Adult,2024-11-28
+SES-10528,USR-1009,CNT-108,Paper Hearts,Drama,Mobile,2026-02-15 18:41:46,29.8,45.0,Premium,North America,Adult,2025-02-14
+SES-10959,USR-1063,CNT-105,Crown of Ashes,Drama,Mobile,2026-06-14 20:17:48,49.1,62.0,Premium,North America,Adult,2025-09-05
+SES-10786,USR-1107,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-08-18 17:27:36,89.9,90.0,Basic,Latin America,Teen,2025-07-09
+SES-10609,USR-1187,CNT-118,Midnight Express 99,Thriller,Tablet,2026-04-19 17:36:08,15.3,49.0,Premium,North America,Adult,2025-10-30
+SES-10428,USR-1005,CNT-110,The Last Cipher,Thriller,Smart TV,2026-02-21 19:38:51,106.8,110.0,Basic,North America,Adult,2026-04-03
+SES-10147,USR-1259,CNT-109,Office Chaos,Comedy,Smart TV,2026-04-04 12:22:03,13.1,24.0,Standard,North America,Kids,2023-10-12
+SES-10894,USR-1063,CNT-110,The Last Cipher,Thriller,Smart TV,2026-07-26 20:34:57,118.5,110.0,Premium,North America,Adult,2026-04-03
+SES-10794,USR-1005,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-07-18 17:08:54,27.0,50.0,Basic,North America,Adult,2026-05-01
+SES-10437,USR-1176,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-03-28 20:40:50,68.7,65.0,Premium,Latin America,Adult,2026-01-25
+SES-10817,USR-1079,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-10-20 23:49:24,79.1,90.0,Basic,North America,Teen,2025-07-09
+SES-10141,USR-1105,CNT-107,Velocity Strike,Action,Laptop/Web,2026-02-25 15:45:20,91.4,115.0,Basic,North America,Teen,2026-02-20
+SES-10881,USR-1018,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-06-03 18:51:44,28.8,24.0,Basic,North America,Kids,2023-10-12
+SES-10404,USR-1268,CNT-108,Paper Hearts,Drama,Mobile,2026-07-27 20:59:30,29.8,45.0,Standard,Europe,Kids,2025-02-14
+SES-10638,USR-1140,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-10-16 18:17:26,40.1,48.0,Standard,Asia-Pacific,Adult,2024-12-01
+SES-10790,USR-1195,CNT-107,Velocity Strike,Action,Laptop/Web,2026-09-08 20:05:13,39.3,115.0,Premium,North America,Teen,2026-02-20
+SES-10501,USR-1246,CNT-112,Apex Predators,Action,Laptop/Web,2026-09-17 20:43:47,52.9,55.0,Standard,Europe,Adult,2026-03-11
+SES-10027,USR-1277,CNT-108,Paper Hearts,Drama,Mobile,2026-10-16 20:56:26,16.3,45.0,Standard,Asia-Pacific,Teen,2025-02-14
+SES-10156,USR-1154,CNT-112,Apex Predators,Action,Mobile,2026-07-17 21:34:31,25.9,55.0,Standard,North America,Adult,2026-03-11
+SES-10930,USR-1164,CNT-109,Office Chaos,Comedy,Smart TV,2026-09-27 10:10:03,19.3,24.0,Standard,North America,Adult,2023-10-12
+SES-10825,USR-1124,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-08-17 20:33:21,35.0,65.0,Premium,Europe,Adult,2026-01-25
+SES-10668,USR-1021,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-11-21 15:13:33,74.8,65.0,Premium,Asia-Pacific,Adult,2026-01-25
+SES-10508,USR-1161,CNT-120,Pixel Quest,Comedy,Mobile,2026-01-21 01:16:12,9.5,22.0,Standard,North America,Adult,2025-04-01
+SES-10606,USR-1162,CNT-114,Golden Hour,Drama,Smart TV,2026-01-05 20:24:37,120.8,98.0,Premium,Asia-Pacific,Kids,2024-11-28
+SES-10387,USR-1164,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-12-10 22:52:45,91.2,124.0,Standard,North America,Adult,2025-06-14
+SES-10100,USR-1217,CNT-103,Laugh Track City,Comedy,Smart TV,2026-04-22 13:07:03,21.5,28.0,Standard,Europe,Adult,2024-08-22
+SES-10470,USR-1205,CNT-120,Pixel Quest,Comedy,Mobile,2026-04-16 21:44:54,11.1,22.0,Standard,Europe,Adult,2025-04-01
+SES-10807,USR-1046,CNT-105,Crown of Ashes,Drama,Mobile,2026-09-02 20:42:04,43.7,62.0,Standard,North America,Teen,2025-09-05
+SES-10167,USR-1153,CNT-116,Rogue Protocol,Action,Smart TV,2026-10-01 12:45:31,132.1,132.0,Premium,Europe,Adult,2025-12-18
+SES-10782,USR-1250,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-07-04 09:30:29,24.3,58.0,Standard,Europe,Adult,2025-11-15
+SES-10024,USR-1168,CNT-119,Starlight Academy,Drama,Mobile,2026-03-27 19:40:52,12.9,44.0,Basic,Europe,Adult,2026-06-15
+SES-10843,USR-1047,CNT-108,Paper Hearts,Drama,Mobile,2026-11-28 22:05:53,16.6,45.0,Premium,North America,Adult,2025-02-14
+SES-10205,USR-1009,CNT-105,Crown of Ashes,Drama,Mobile,2026-01-27 09:02:28,18.9,62.0,Premium,North America,Adult,2025-09-05
+SES-10034,USR-1002,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-02-26 23:34:16,23.3,48.0,Basic,Asia-Pacific,Adult,2024-12-01
+SES-10987,USR-1096,CNT-112,Apex Predators,Action,Tablet,2026-03-24 20:52:47,60.5,55.0,Premium,Asia-Pacific,Adult,2026-03-11
+SES-10550,USR-1072,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-03-11 19:36:42,14.3,24.0,Standard,Latin America,Kids,2023-10-12
+SES-10717,USR-1137,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-08-26 13:14:14,33.9,50.0,Standard,North America,Teen,2026-05-01
+SES-10619,USR-1147,CNT-109,Office Chaos,Comedy,Tablet,2026-02-26 21:40:51,20.5,24.0,Standard,Asia-Pacific,Adult,2023-10-12
+SES-10927,USR-1142,CNT-110,The Last Cipher,Thriller,Mobile,2026-01-26 19:23:37,56.1,110.0,Standard,Europe,Adult,2026-04-03
+SES-10571,USR-1221,CNT-111,Culinary Trails,Documentary,Mobile,2026-05-24 21:44:33,27.5,42.0,Standard,North America,Kids,2025-05-19
+SES-10010,USR-1227,CNT-119,Starlight Academy,Drama,Smart TV,2026-08-17 14:27:44,41.3,44.0,Basic,North America,Adult,2026-06-15
+SES-10011,USR-1155,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-05-30 21:06:15,89.0,124.0,Standard,North America,Adult,2025-06-14
+SES-10080,USR-1077,CNT-107,Velocity Strike,Action,Smart TV,2026-08-15 20:58:22,44.0,115.0,Basic,Latin America,Adult,2026-02-20
+SES-10562,USR-1263,CNT-101,The Silent Meridian,Sci-Fi,Tablet,2026-08-11 10:10:16,69.6,58.0,Premium,North America,Adult,2025-11-15
+SES-10756,USR-1015,CNT-117,Mind of a Champion,Documentary,Mobile,2026-03-17 15:21:59,103.5,90.0,Basic,North America,Adult,2025-07-09
+SES-10119,USR-1225,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-01-27 13:41:23,62.1,58.0,Premium,North America,Adult,2025-11-15
+SES-10694,USR-1227,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-06-21 06:52:14,47.8,50.0,Basic,North America,Adult,2026-05-01
+SES-10235,USR-1042,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-11-30 19:02:05,62.5,50.0,Standard,North America,Adult,2026-05-01
+SES-10500,USR-1092,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-09-27 19:45:07,44.9,110.0,Premium,North America,Adult,2026-04-03
+SES-10710,USR-1117,CNT-108,Paper Hearts,Drama,Mobile,2026-08-11 10:19:58,48.3,45.0,Standard,Europe,Kids,2025-02-14
+SES-10290,USR-1058,CNT-112,Apex Predators,Action,Mobile,2026-04-15 20:52:23,27.2,55.0,Standard,Europe,Teen,2026-03-11
+SES-10217,USR-1112,CNT-110,The Last Cipher,Thriller,Smart TV,2026-12-04 22:19:58,71.5,110.0,Basic,Asia-Pacific,Teen,2026-04-03
+SES-10050,USR-1059,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-08-11 13:27:54,13.6,65.0,Premium,North America,Adult,2026-01-25
+SES-10474,USR-1067,CNT-110,The Last Cipher,Thriller,Smart TV,2026-07-09 09:26:28,123.3,110.0,Premium,Asia-Pacific,Kids,2026-04-03
+SES-10564,USR-1146,CNT-119,Starlight Academy,Drama,Mobile,2026-03-26 17:30:55,25.0,44.0,Basic,North America,Teen,2026-06-15
+SES-10874,USR-1139,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-02-19 04:36:03,81.7,124.0,Basic,North America,Adult,2025-06-14
+SES-10467,USR-1161,CNT-109,Office Chaos,Comedy,Smart TV,2026-02-15 08:48:56,22.9,24.0,Standard,North America,Adult,2023-10-12
+SES-10593,USR-1129,CNT-114,Golden Hour,Drama,Laptop/Web,2026-05-27 19:49:15,83.8,98.0,Standard,North America,Adult,2024-11-28
+SES-10145,USR-1168,CNT-119,Starlight Academy,Drama,Mobile,2026-10-08 15:48:10,31.5,44.0,Basic,Europe,Adult,2026-06-15
+SES-10708,USR-1016,CNT-119,Starlight Academy,Drama,Smart TV,2026-04-19 13:21:57,53.1,44.0,Basic,North America,Adult,2026-06-15
+SES-10669,USR-1119,CNT-111,Culinary Trails,Documentary,Mobile,2026-03-15 12:42:15,3.4,42.0,Premium,North America,Kids,2025-05-19
+SES-10775,USR-1160,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-05-12 18:03:08,47.8,50.0,Standard,Asia-Pacific,Teen,2026-05-01
+SES-10334,USR-1140,CNT-111,Culinary Trails,Documentary,Smart TV,2026-04-13 20:36:40,28.2,42.0,Standard,Asia-Pacific,Adult,2025-05-19
+SES-10113,USR-1198,CNT-107,Velocity Strike,Action,Tablet,2026-03-14 18:31:23,86.8,115.0,Basic,North America,Teen,2026-02-20
+SES-10400,USR-1136,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-07-31 16:23:56,56.8,52.0,Basic,North America,Adult,2026-01-10
+SES-10945,USR-1106,CNT-112,Apex Predators,Action,Smart TV,2026-03-19 11:22:01,67.4,55.0,Premium,Europe,Adult,2026-03-11
+SES-10652,USR-1080,CNT-108,Paper Hearts,Drama,Mobile,2026-02-04 13:31:05,41.9,45.0,Basic,Europe,Adult,2025-02-14
+SES-10384,USR-1151,CNT-103,Laugh Track City,Comedy,Smart TV,2026-10-11 00:44:36,19.7,28.0,Premium,Asia-Pacific,Adult,2024-08-22
+SES-10339,USR-1215,CNT-105,Crown of Ashes,Drama,Smart TV,2026-04-07 17:46:20,56.5,62.0,Standard,North America,Teen,2025-09-05
+SES-10573,USR-1051,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-04-09 18:14:58,19.6,24.0,Premium,Asia-Pacific,Adult,2023-10-12
+SES-10917,USR-1198,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-04-21 16:19:28,39.9,45.0,Basic,North America,Teen,2025-02-14
+SES-10628,USR-1270,CNT-117,Mind of a Champion,Documentary,Tablet,2026-01-12 04:22:55,63.9,90.0,Standard,Europe,Adult,2025-07-09
+SES-10755,USR-1166,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-02-14 20:21:25,67.6,132.0,Standard,Europe,Adult,2025-12-18
+SES-10352,USR-1232,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-01-30 22:08:49,52.5,48.0,Premium,Asia-Pacific,Adult,2024-12-01
+SES-10657,USR-1251,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-03-14 18:20:46,81.0,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10439,USR-1151,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-02-19 20:46:51,11.7,52.0,Premium,Asia-Pacific,Adult,2026-01-10
+SES-10026,USR-1060,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-12-11 18:24:29,43.9,52.0,Standard,Europe,Adult,2026-01-10
+SES-10647,USR-1107,CNT-110,The Last Cipher,Thriller,Smart TV,2026-09-22 22:59:20,24.9,110.0,Basic,Latin America,Teen,2026-04-03
+SES-10718,USR-1184,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-10-30 18:32:54,35.8,52.0,Basic,Asia-Pacific,Adult,2026-01-10
+SES-10323,USR-1007,CNT-120,Pixel Quest,Comedy,Mobile,2026-05-03 10:55:53,9.8,22.0,Premium,North America,Teen,2025-04-01
+SES-10496,USR-1128,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-05-14 23:28:51,45.1,48.0,Standard,North America,Adult,2024-12-01
+SES-10772,USR-1164,CNT-116,Rogue Protocol,Action,Smart TV,2026-09-18 09:09:10,91.9,132.0,Standard,North America,Adult,2025-12-18
+SES-10834,USR-1171,CNT-120,Pixel Quest,Comedy,Mobile,2026-04-11 22:16:11,10.1,22.0,Basic,North America,Teen,2025-04-01
+SES-10184,USR-1168,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-09-17 08:08:30,48.2,52.0,Basic,Europe,Adult,2026-01-10
+SES-10368,USR-1279,CNT-116,Rogue Protocol,Action,Mobile,2026-05-29 21:22:30,86.2,132.0,Premium,Europe,Adult,2025-12-18
+SES-10343,USR-1156,CNT-115,Standup Live: Unfiltered,Comedy,Tablet,2026-04-05 18:37:31,51.9,65.0,Basic,North America,Adult,2026-01-25
+SES-10307,USR-1081,CNT-109,Office Chaos,Comedy,Tablet,2026-01-01 23:27:12,25.1,24.0,Standard,Europe,Adult,2023-10-12
+SES-10218,USR-1098,CNT-120,Pixel Quest,Comedy,Tablet,2026-02-15 20:48:30,15.0,22.0,Premium,Asia-Pacific,Adult,2025-04-01
+SES-10866,USR-1243,CNT-110,The Last Cipher,Thriller,Mobile,2026-03-04 20:02:03,60.8,110.0,Standard,North America,Adult,2026-04-03
+SES-10038,USR-1114,CNT-119,Starlight Academy,Drama,Mobile,2026-01-17 20:58:55,7.0,44.0,Standard,Asia-Pacific,Adult,2026-06-15
+SES-10314,USR-1189,CNT-118,Midnight Express 99,Thriller,Laptop/Web,2026-02-23 16:52:48,45.8,49.0,Premium,Asia-Pacific,Adult,2025-10-30
+SES-10567,USR-1036,CNT-105,Crown of Ashes,Drama,Mobile,2026-05-30 10:01:12,8.7,62.0,Standard,North America,Adult,2025-09-05
+SES-10189,USR-1113,CNT-120,Pixel Quest,Comedy,Smart TV,2026-07-05 10:47:38,13.9,22.0,Basic,Asia-Pacific,Adult,2025-04-01
+SES-10456,USR-1020,CNT-108,Paper Hearts,Drama,Smart TV,2026-09-06 13:34:39,29.1,45.0,Premium,North America,Adult,2025-02-14
+SES-10037,USR-1033,CNT-110,The Last Cipher,Thriller,Mobile,2026-10-30 16:37:06,77.2,110.0,Premium,Europe,Kids,2026-04-03
+SES-10677,USR-1114,CNT-105,Crown of Ashes,Drama,Laptop/Web,2026-05-03 02:52:44,29.4,62.0,Standard,Asia-Pacific,Adult,2025-09-05
+SES-10478,USR-1198,CNT-103,Laugh Track City,Comedy,Smart TV,2026-11-17 19:39:03,24.9,28.0,Basic,North America,Teen,2024-08-22
+SES-10850,USR-1275,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-08-13 13:04:02,17.2,28.0,Standard,Asia-Pacific,Kids,2024-08-22
+SES-10637,USR-1200,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-03-27 14:27:40,90.1,90.0,Standard,North America,Kids,2025-07-09
+SES-10453,USR-1223,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-02-21 15:57:31,29.6,49.0,Premium,North America,Adult,2025-10-30
+SES-10234,USR-1192,CNT-120,Pixel Quest,Comedy,Smart TV,2026-06-28 19:44:14,14.9,22.0,Premium,North America,Teen,2025-04-01
+SES-10911,USR-1227,CNT-107,Velocity Strike,Action,Smart TV,2026-02-13 20:57:02,86.5,115.0,Basic,North America,Adult,2026-02-20
+SES-10752,USR-1001,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-06-30 19:07:47,11.6,28.0,Standard,North America,Adult,2024-08-22
+SES-10406,USR-1265,CNT-116,Rogue Protocol,Action,Tablet,2026-09-21 23:09:07,117.4,132.0,Premium,Asia-Pacific,Adult,2025-12-18
+SES-10702,USR-1056,CNT-101,The Silent Meridian,Sci-Fi,Tablet,2026-12-03 21:24:14,57.5,58.0,Basic,North America,Adult,2025-11-15
+SES-10066,USR-1159,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-03-28 15:10:04,64.3,65.0,Standard,Latin America,Adult,2026-01-25
+SES-10434,USR-1265,CNT-116,Rogue Protocol,Action,Mobile,2026-01-23 21:51:51,109.5,132.0,Premium,Asia-Pacific,Adult,2025-12-18
+SES-10164,USR-1167,CNT-120,Pixel Quest,Comedy,Mobile,2026-07-05 18:20:11,9.8,22.0,Standard,North America,Adult,2025-04-01
+SES-10264,USR-1274,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-12-04 20:34:02,54.4,110.0,Premium,Asia-Pacific,Adult,2026-04-03
+SES-10973,USR-1024,CNT-103,Laugh Track City,Comedy,Smart TV,2026-05-23 16:47:37,28.1,28.0,Standard,North America,Kids,2024-08-22
+SES-10577,USR-1275,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-05-23 19:43:25,19.1,24.0,Standard,Asia-Pacific,Kids,2023-10-12
+SES-10236,USR-1194,CNT-112,Apex Predators,Action,Smart TV,2026-01-22 19:44:10,52.8,55.0,Premium,North America,Teen,2026-03-11
+SES-10176,USR-1031,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-02-04 19:14:34,41.3,44.0,Basic,Asia-Pacific,Teen,2026-06-15
+SES-10719,USR-1192,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-05-31 18:08:10,91.8,124.0,Premium,North America,Teen,2025-06-14
+SES-10477,USR-1049,CNT-109,Office Chaos,Comedy,Mobile,2026-10-10 13:22:42,19.1,24.0,Standard,North America,Adult,2023-10-12
+SES-10072,USR-1029,CNT-107,Velocity Strike,Action,Smart TV,2026-01-29 15:28:02,133.2,115.0,Standard,North America,Kids,2026-02-20
+SES-10942,USR-1058,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-10-28 18:27:02,52.6,52.0,Standard,Europe,Teen,2026-01-10
+SES-10090,USR-1100,CNT-108,Paper Hearts,Drama,Smart TV,2026-08-10 23:29:49,42.0,45.0,Basic,North America,Teen,2025-02-14
+SES-10118,USR-1208,CNT-108,Paper Hearts,Drama,Smart TV,2026-11-08 20:10:01,25.3,45.0,Basic,North America,Adult,2025-02-14
+SES-10322,USR-1123,CNT-110,The Last Cipher,Thriller,Smart TV,2026-02-13 13:40:38,104.6,110.0,Standard,Asia-Pacific,Adult,2026-04-03
+SES-10616,USR-1132,CNT-107,Velocity Strike,Action,Tablet,2026-06-09 09:55:43,88.7,115.0,Standard,North America,Adult,2026-02-20
+SES-10948,USR-1112,CNT-114,Golden Hour,Drama,Smart TV,2026-04-20 11:48:34,65.4,98.0,Basic,Asia-Pacific,Teen,2024-11-28
+SES-10533,USR-1192,CNT-120,Pixel Quest,Comedy,Smart TV,2026-01-05 19:35:09,17.7,22.0,Premium,North America,Teen,2025-04-01
+SES-10062,USR-1022,CNT-109,Office Chaos,Comedy,Mobile,2026-06-28 22:55:20,14.5,24.0,Standard,Asia-Pacific,Teen,2023-10-12
+SES-10697,USR-1157,CNT-109,Office Chaos,Comedy,Smart TV,2026-01-09 15:47:34,21.4,24.0,Premium,North America,Adult,2023-10-12
+SES-10187,USR-1032,CNT-114,Golden Hour,Drama,Mobile,2026-06-30 15:25:43,75.3,98.0,Standard,North America,Adult,2024-11-28
+SES-10419,USR-1097,CNT-109,Office Chaos,Comedy,Mobile,2026-11-16 17:31:48,22.7,24.0,Standard,North America,Adult,2023-10-12
+SES-10402,USR-1032,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-09-28 20:05:42,85.3,124.0,Standard,North America,Adult,2025-06-14
+SES-10233,USR-1099,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-04-09 21:17:50,41.5,50.0,Premium,Europe,Adult,2026-05-01
+SES-10482,USR-1046,CNT-118,Midnight Express 99,Thriller,Mobile,2026-06-23 15:31:47,20.1,49.0,Standard,North America,Teen,2025-10-30
+SES-10073,USR-1147,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-12-02 23:05:39,33.3,52.0,Standard,Asia-Pacific,Adult,2026-01-10
+SES-10452,USR-1024,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-04-23 17:33:38,42.7,48.0,Standard,North America,Kids,2024-12-01
+SES-10271,USR-1060,CNT-117,Mind of a Champion,Documentary,Mobile,2026-10-11 10:19:21,90.9,90.0,Standard,Europe,Adult,2025-07-09
+SES-10112,USR-1064,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-06-19 21:47:28,96.8,132.0,Standard,Europe,Adult,2025-12-18
+SES-10510,USR-1280,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-03-18 20:12:18,28.7,65.0,Basic,Europe,Kids,2026-01-25
+SES-10566,USR-1262,CNT-105,Crown of Ashes,Drama,Mobile,2026-10-09 20:59:29,34.0,62.0,Standard,North America,Teen,2025-09-05
+SES-10819,USR-1136,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-02-15 06:29:25,43.6,65.0,Basic,North America,Adult,2026-01-25
+SES-10227,USR-1095,CNT-119,Starlight Academy,Drama,Smart TV,2026-07-30 23:03:33,36.7,44.0,Standard,North America,Adult,2026-06-15
+SES-10330,USR-1045,CNT-119,Starlight Academy,Drama,Smart TV,2026-02-15 17:38:03,42.2,44.0,Premium,Latin America,Adult,2026-06-15
+SES-10595,USR-1196,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-03-27 20:14:51,52.4,50.0,Basic,Europe,Adult,2026-05-01
+SES-10935,USR-1074,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-07-21 14:49:31,53.2,58.0,Standard,Latin America,Adult,2025-11-15
+SES-10196,USR-1002,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-08-13 07:27:22,48.5,65.0,Basic,Asia-Pacific,Adult,2026-01-25
+SES-10337,USR-1261,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-11-30 21:15:02,25.7,58.0,Premium,Europe,Adult,2025-11-15
+SES-10479,USR-1081,CNT-110,The Last Cipher,Thriller,Smart TV,2026-07-02 21:55:10,137.5,110.0,Standard,Europe,Adult,2026-04-03
+SES-10760,USR-1170,CNT-116,Rogue Protocol,Action,Smart TV,2026-12-11 21:04:09,128.6,132.0,Standard,North America,Adult,2025-12-18
+SES-10029,USR-1121,CNT-118,Midnight Express 99,Thriller,Tablet,2026-02-08 23:23:34,29.2,49.0,Premium,North America,Adult,2025-10-30
+SES-10570,USR-1067,CNT-119,Starlight Academy,Drama,Mobile,2026-07-29 21:57:49,24.7,44.0,Premium,Asia-Pacific,Kids,2026-06-15
+SES-10889,USR-1029,CNT-111,Culinary Trails,Documentary,Smart TV,2026-09-20 16:03:07,39.9,42.0,Standard,North America,Kids,2025-05-19
+SES-10475,USR-1134,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-01-05 20:43:33,56.7,50.0,Standard,Europe,Adult,2026-05-01
+SES-10138,USR-1108,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-06-11 19:01:31,87.5,132.0,Premium,Asia-Pacific,Teen,2025-12-18
+SES-10539,USR-1036,CNT-119,Starlight Academy,Drama,Mobile,2026-05-04 18:21:39,39.7,44.0,Standard,North America,Adult,2026-06-15
+SES-10744,USR-1234,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-05-20 22:05:49,53.7,65.0,Standard,Asia-Pacific,Kids,2026-01-25
+SES-10921,USR-1034,CNT-119,Starlight Academy,Drama,Smart TV,2026-08-18 20:05:00,46.5,44.0,Premium,North America,Teen,2026-06-15
+SES-10394,USR-1016,CNT-109,Office Chaos,Comedy,Smart TV,2026-09-11 11:56:27,29.4,24.0,Basic,North America,Adult,2023-10-12
+SES-10383,USR-1183,CNT-105,Crown of Ashes,Drama,Laptop/Web,2026-08-17 21:24:19,14.3,62.0,Premium,Europe,Adult,2025-09-05
+SES-10978,USR-1163,CNT-108,Paper Hearts,Drama,Mobile,2026-06-01 15:06:51,3.6,45.0,Standard,Asia-Pacific,Adult,2025-02-14
+SES-10975,USR-1126,CNT-105,Crown of Ashes,Drama,Mobile,2026-09-09 15:05:58,33.4,62.0,Basic,Asia-Pacific,Adult,2025-09-05
+SES-10680,USR-1048,CNT-112,Apex Predators,Action,Laptop/Web,2026-08-10 22:46:04,57.5,55.0,Standard,North America,Teen,2026-03-11
+SES-10757,USR-1243,CNT-116,Rogue Protocol,Action,Mobile,2026-09-08 10:09:40,102.1,132.0,Standard,North America,Adult,2025-12-18
+SES-10709,USR-1071,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-05-29 18:43:39,12.5,52.0,Standard,Asia-Pacific,Adult,2026-01-10
+SES-10329,USR-1034,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-06-19 20:54:15,46.0,48.0,Premium,North America,Teen,2024-12-01
+SES-10013,USR-1005,CNT-112,Apex Predators,Action,Mobile,2026-09-24 20:03:58,39.1,55.0,Basic,North America,Adult,2026-03-11
+SES-10586,USR-1266,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-01-14 21:32:33,34.2,48.0,Premium,Europe,Kids,2024-12-01
+SES-10905,USR-1079,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-02-15 05:20:36,106.9,124.0,Basic,North America,Teen,2025-06-14
+SES-10207,USR-1029,CNT-103,Laugh Track City,Comedy,Mobile,2026-04-23 13:58:46,21.8,28.0,Standard,North America,Kids,2024-08-22
+SES-10104,USR-1035,CNT-119,Starlight Academy,Drama,Smart TV,2026-07-31 18:32:35,28.3,44.0,Standard,Europe,Adult,2026-06-15
+SES-10463,USR-1107,CNT-114,Golden Hour,Drama,Mobile,2026-07-06 15:00:00,46.6,98.0,Basic,Latin America,Teen,2024-11-28
+SES-10310,USR-1157,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-10-21 13:41:05,39.0,65.0,Premium,North America,Adult,2026-01-25
+SES-10495,USR-1165,CNT-110,The Last Cipher,Thriller,Mobile,2026-05-30 17:38:58,113.4,110.0,Standard,North America,Adult,2026-04-03
+SES-10223,USR-1134,CNT-112,Apex Predators,Action,Smart TV,2026-08-15 19:26:18,53.4,55.0,Standard,Europe,Adult,2026-03-11
+SES-10154,USR-1020,CNT-103,Laugh Track City,Comedy,Smart TV,2026-05-10 21:33:29,24.4,28.0,Premium,North America,Adult,2024-08-22
+SES-10181,USR-1259,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-03-16 21:21:10,97.9,110.0,Standard,North America,Kids,2026-04-03
+SES-10640,USR-1252,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-01-08 10:34:01,66.4,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10183,USR-1099,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-11-29 19:25:52,47.4,124.0,Premium,Europe,Adult,2025-06-14
+SES-10872,USR-1113,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-08-16 18:56:27,33.5,52.0,Basic,Asia-Pacific,Adult,2026-01-10
+SES-10332,USR-1178,CNT-111,Culinary Trails,Documentary,Smart TV,2026-11-01 21:16:10,26.1,42.0,Standard,Europe,Adult,2025-05-19
+SES-10464,USR-1057,CNT-117,Mind of a Champion,Documentary,Mobile,2026-09-17 18:05:49,63.3,90.0,Basic,North America,Kids,2025-07-09
+SES-10142,USR-1177,CNT-120,Pixel Quest,Comedy,Smart TV,2026-02-20 20:32:35,24.4,22.0,Basic,North America,Adult,2025-04-01
+SES-10650,USR-1223,CNT-107,Velocity Strike,Action,Smart TV,2026-03-06 21:37:07,111.9,115.0,Premium,North America,Adult,2026-02-20
+SES-10767,USR-1168,CNT-103,Laugh Track City,Comedy,Tablet,2026-12-05 08:33:43,20.5,28.0,Basic,Europe,Adult,2024-08-22
+SES-10537,USR-1237,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-01-29 14:04:16,31.5,50.0,Standard,North America,Adult,2026-05-01
+SES-10759,USR-1267,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-10-09 20:35:34,30.3,48.0,Standard,Asia-Pacific,Adult,2024-12-01
+SES-10699,USR-1010,CNT-108,Paper Hearts,Drama,Smart TV,2026-09-15 18:16:10,46.0,45.0,Basic,Asia-Pacific,Adult,2025-02-14
+SES-10317,USR-1112,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-02-09 10:07:37,47.0,52.0,Basic,Asia-Pacific,Teen,2026-01-10
+SES-10416,USR-1138,CNT-119,Starlight Academy,Drama,Smart TV,2026-01-08 15:50:19,28.8,44.0,Premium,Asia-Pacific,Adult,2026-06-15
+SES-10211,USR-1269,CNT-107,Velocity Strike,Action,Smart TV,2026-06-11 17:19:24,108.7,115.0,Standard,North America,Adult,2026-02-20
+SES-10516,USR-1279,CNT-111,Culinary Trails,Documentary,Mobile,2026-02-05 16:56:13,35.2,42.0,Premium,Europe,Adult,2025-05-19
+SES-10143,USR-1124,CNT-110,The Last Cipher,Thriller,Smart TV,2026-04-14 17:09:06,51.3,110.0,Premium,Europe,Adult,2026-04-03
+SES-10003,USR-1278,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-01-27 13:43:58,55.8,58.0,Standard,Europe,Adult,2025-11-15
+SES-10363,USR-1026,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-08-11 17:46:25,77.2,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10005,USR-1052,CNT-109,Office Chaos,Comedy,Smart TV,2026-09-27 14:01:02,18.4,24.0,Standard,North America,Adult,2023-10-12
+SES-10045,USR-1079,CNT-114,Golden Hour,Drama,Smart TV,2026-07-04 07:53:05,48.5,98.0,Basic,North America,Teen,2024-11-28
+SES-10940,USR-1176,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-04-29 03:52:07,86.3,124.0,Premium,Latin America,Adult,2025-06-14
+SES-10282,USR-1069,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-04-03 15:11:23,39.1,48.0,Standard,North America,Adult,2024-12-01
+SES-10672,USR-1093,CNT-111,Culinary Trails,Documentary,Tablet,2026-07-16 15:10:34,10.2,42.0,Basic,Europe,Adult,2025-05-19
+SES-10203,USR-1195,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-04-07 18:09:17,95.2,90.0,Premium,North America,Teen,2025-07-09
+SES-10303,USR-1235,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-09-28 16:04:50,41.8,50.0,Premium,North America,Adult,2026-05-01
+SES-10556,USR-1265,CNT-105,Crown of Ashes,Drama,Laptop/Web,2026-03-28 18:22:52,39.8,62.0,Premium,Asia-Pacific,Adult,2025-09-05
+SES-10366,USR-1256,CNT-108,Paper Hearts,Drama,Smart TV,2026-08-02 18:05:17,32.9,45.0,Premium,Europe,Adult,2025-02-14
+SES-10359,USR-1072,CNT-103,Laugh Track City,Comedy,Smart TV,2026-01-24 21:14:08,24.9,28.0,Standard,Latin America,Kids,2024-08-22
+SES-10543,USR-1157,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-02-12 11:38:05,95.4,110.0,Premium,North America,Adult,2026-04-03
+SES-10513,USR-1239,CNT-114,Golden Hour,Drama,Mobile,2026-03-02 05:59:20,57.8,98.0,Standard,North America,Adult,2024-11-28
+SES-10372,USR-1124,CNT-105,Crown of Ashes,Drama,Laptop/Web,2026-11-14 21:47:03,53.3,62.0,Premium,Europe,Adult,2025-09-05
+SES-10684,USR-1062,CNT-118,Midnight Express 99,Thriller,Tablet,2026-03-30 20:54:38,42.0,49.0,Basic,Europe,Adult,2025-10-30
+SES-10582,USR-1083,CNT-108,Paper Hearts,Drama,Smart TV,2026-09-04 00:05:52,32.8,45.0,Basic,Europe,Adult,2025-02-14
+SES-10379,USR-1166,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-02-27 19:58:09,69.6,58.0,Standard,Europe,Adult,2025-11-15
+SES-10232,USR-1221,CNT-116,Rogue Protocol,Action,Smart TV,2026-03-11 09:06:33,114.5,132.0,Standard,North America,Kids,2025-12-18
+SES-10238,USR-1022,CNT-105,Crown of Ashes,Drama,Smart TV,2026-12-04 20:36:30,53.4,62.0,Standard,Asia-Pacific,Teen,2025-09-05
+SES-10933,USR-1086,CNT-111,Culinary Trails,Documentary,Laptop/Web,2026-12-05 15:54:43,16.5,42.0,Premium,North America,Adult,2025-05-19
+SES-10172,USR-1071,CNT-103,Laugh Track City,Comedy,Mobile,2026-10-15 19:15:03,12.5,28.0,Standard,Asia-Pacific,Adult,2024-08-22
+SES-10274,USR-1056,CNT-114,Golden Hour,Drama,Mobile,2026-03-05 22:47:15,64.0,98.0,Basic,North America,Adult,2024-11-28
+SES-10674,USR-1221,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-05-06 19:36:34,66.4,90.0,Standard,North America,Kids,2025-07-09
+SES-10548,USR-1149,CNT-103,Laugh Track City,Comedy,Mobile,2026-07-14 18:25:23,16.8,28.0,Premium,Asia-Pacific,Adult,2024-08-22
+SES-10909,USR-1003,CNT-120,Pixel Quest,Comedy,Mobile,2026-08-01 23:21:41,17.9,22.0,Premium,North America,Adult,2025-04-01
+SES-10195,USR-1030,CNT-112,Apex Predators,Action,Smart TV,2026-09-19 21:46:01,47.2,55.0,Standard,North America,Adult,2026-03-11
+SES-10711,USR-1230,CNT-111,Culinary Trails,Documentary,Mobile,2026-03-22 19:37:34,29.5,42.0,Standard,North America,Adult,2025-05-19
+SES-10103,USR-1124,CNT-112,Apex Predators,Action,Tablet,2026-03-14 20:05:33,36.2,55.0,Premium,Europe,Adult,2026-03-11
+SES-10764,USR-1232,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-04-28 12:19:11,71.9,90.0,Premium,Asia-Pacific,Adult,2025-07-09
+SES-10503,USR-1196,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-09-18 07:17:48,11.3,28.0,Basic,Europe,Adult,2024-08-22
+SES-10210,USR-1219,CNT-112,Apex Predators,Action,Smart TV,2026-01-19 23:41:42,68.8,55.0,Premium,Europe,Adult,2026-03-11
+SES-10922,USR-1140,CNT-108,Paper Hearts,Drama,Tablet,2026-08-04 18:36:48,22.2,45.0,Standard,Asia-Pacific,Adult,2025-02-14
+SES-10661,USR-1199,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-09-23 18:35:09,62.8,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10163,USR-1242,CNT-118,Midnight Express 99,Thriller,Mobile,2026-10-13 20:45:08,46.0,49.0,Standard,Latin America,Kids,2025-10-30
+SES-10671,USR-1184,CNT-114,Golden Hour,Drama,Smart TV,2026-09-30 20:56:06,107.2,98.0,Basic,Asia-Pacific,Adult,2024-11-28
+SES-10492,USR-1235,CNT-114,Golden Hour,Drama,Mobile,2026-07-15 10:31:00,100.0,98.0,Premium,North America,Adult,2024-11-28
+SES-10660,USR-1187,CNT-116,Rogue Protocol,Action,Tablet,2026-04-03 15:04:42,93.1,132.0,Premium,North America,Adult,2025-12-18
+SES-10088,USR-1225,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-05-22 20:15:28,42.5,58.0,Premium,North America,Adult,2025-11-15
+SES-10733,USR-1044,CNT-111,Culinary Trails,Documentary,Tablet,2026-05-30 20:32:39,35.2,42.0,Premium,North America,Adult,2025-05-19
+SES-10598,USR-1161,CNT-107,Velocity Strike,Action,Mobile,2026-12-14 19:11:47,46.6,115.0,Standard,North America,Adult,2026-02-20
+SES-10663,USR-1067,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-01-13 12:31:12,100.8,124.0,Premium,Asia-Pacific,Kids,2025-06-14
+SES-10398,USR-1246,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-01-10 12:40:18,132.1,124.0,Standard,Europe,Adult,2025-06-14
+SES-10527,USR-1117,CNT-119,Starlight Academy,Drama,Mobile,2026-06-08 16:40:25,10.7,44.0,Standard,Europe,Kids,2026-06-15
+SES-10191,USR-1042,CNT-111,Culinary Trails,Documentary,Mobile,2026-07-25 20:04:58,22.6,42.0,Standard,North America,Adult,2025-05-19
+SES-10179,USR-1149,CNT-118,Midnight Express 99,Thriller,Tablet,2026-01-04 14:38:06,33.1,49.0,Premium,Asia-Pacific,Adult,2025-10-30
+SES-10393,USR-1039,CNT-111,Culinary Trails,Documentary,Mobile,2026-02-06 15:39:57,13.4,42.0,Premium,Asia-Pacific,Adult,2025-05-19
+SES-10981,USR-1039,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-07-28 12:16:03,89.4,90.0,Premium,Asia-Pacific,Adult,2025-07-09
+SES-10554,USR-1267,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-04-17 21:16:37,35.7,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10902,USR-1156,CNT-112,Apex Predators,Action,Smart TV,2026-11-03 15:50:16,40.3,55.0,Basic,North America,Adult,2026-03-11
+SES-10686,USR-1258,CNT-114,Golden Hour,Drama,Tablet,2026-03-01 06:46:25,89.3,98.0,Basic,North America,Adult,2024-11-28
+SES-10512,USR-1143,CNT-112,Apex Predators,Action,Smart TV,2026-02-20 11:54:16,44.5,55.0,Standard,North America,Teen,2026-03-11
+SES-10685,USR-1196,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-07-23 05:34:36,32.0,58.0,Basic,Europe,Adult,2025-11-15
+SES-10440,USR-1094,CNT-119,Starlight Academy,Drama,Smart TV,2026-05-11 19:14:22,35.5,44.0,Standard,Asia-Pacific,Adult,2026-06-15
+SES-10472,USR-1082,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-08-18 18:36:43,4.2,52.0,Premium,North America,Adult,2026-01-10
+SES-10399,USR-1243,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-04-30 21:30:31,64.1,90.0,Standard,North America,Adult,2025-07-09
+SES-10579,USR-1130,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-08-13 16:45:25,8.5,22.0,Standard,Latin America,Adult,2025-04-01
+SES-10485,USR-1187,CNT-117,Mind of a Champion,Documentary,Mobile,2026-11-14 12:29:21,41.5,90.0,Premium,North America,Adult,2025-07-09
+SES-10943,USR-1017,CNT-116,Rogue Protocol,Action,Tablet,2026-07-19 19:30:07,118.3,132.0,Standard,Europe,Adult,2025-12-18
+SES-10727,USR-1156,CNT-116,Rogue Protocol,Action,Mobile,2026-04-22 18:27:18,86.4,,Basic,North America,Adult,2025-12-18
+SES-10044,USR-1213,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-05-02 17:42:16,49.0,65.0,Basic,North America,Adult,2026-01-25
+SES-10262,USR-1210,CNT-114,Golden Hour,Drama,Mobile,2026-02-24 19:15:16,62.2,98.0,Basic,Europe,Teen,2024-11-28
+SES-10626,USR-1269,CNT-116,Rogue Protocol,Action,Smart TV,2026-02-02 09:39:09,93.4,132.0,Standard,North America,Adult,2025-12-18
+SES-10430,USR-1193,CNT-118,Midnight Express 99,Thriller,Mobile,2026-06-28 13:29:19,10.3,49.0,Standard,Europe,Adult,2025-10-30
+SES-10229,USR-1119,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-02-28 00:32:29,34.5,52.0,Premium,North America,Kids,2026-01-10
+SES-10006,USR-1029,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-05-26 17:15:33,36.9,48.0,Standard,North America,Kids,2024-12-01
+SES-10966,USR-1259,CNT-105,Crown of Ashes,Drama,Smart TV,2026-05-14 21:34:34,70.5,62.0,Standard,North America,Kids,2025-09-05
+SES-10799,USR-1079,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-12-05 20:08:00,39.7,48.0,Basic,North America,Teen,2024-12-01
+SES-10319,USR-1128,CNT-112,Apex Predators,Action,Tablet,2026-08-22 20:18:49,45.0,55.0,Standard,North America,Adult,2026-03-11
+SES-10877,USR-1118,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-11-29 18:55:13,27.1,52.0,Standard,Latin America,Adult,2026-01-10
+SES-10313,USR-1245,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-05-29 08:51:06,52.1,52.0,Premium,North America,Adult,2026-01-10
+SES-10076,USR-1176,CNT-120,Pixel Quest,Comedy,Smart TV,2026-02-02 18:11:02,22.0,22.0,Premium,Latin America,Adult,2025-04-01
+SES-10174,USR-1052,CNT-114,Golden Hour,Drama,Smart TV,2026-02-23 00:35:59,87.7,98.0,Standard,North America,Adult,2024-11-28
+SES-10821,USR-1200,CNT-110,The Last Cipher,Thriller,Smart TV,2026-02-26 18:27:00,77.7,110.0,Standard,North America,Kids,2026-04-03
+SES-10052,USR-1159,CNT-119,Starlight Academy,Drama,Mobile,2026-05-17 00:55:09,24.4,44.0,Standard,Latin America,Adult,2026-06-15
+SES-10776,USR-1026,CNT-103,Laugh Track City,Comedy,Mobile,2026-01-21 08:25:11,7.2,28.0,Standard,Latin America,Adult,2024-08-22
+SES-10899,USR-1228,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-01-09 14:04:01,66.9,65.0,Basic,North America,Adult,2026-01-25
+SES-10221,USR-1051,CNT-116,Rogue Protocol,Action,Tablet,2026-10-08 18:53:20,158.4,132.0,Premium,Asia-Pacific,Adult,2025-12-18
+SES-10509,USR-1227,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-09-04 20:41:23,67.6,90.0,Basic,North America,Adult,2025-07-09
+SES-10569,USR-1020,CNT-118,Midnight Express 99,Thriller,Mobile,2026-07-26 18:07:05,8.9,49.0,Premium,North America,Adult,2025-10-30
+SES-10388,USR-1172,CNT-109,Office Chaos,Comedy,Smart TV,2026-04-13 12:44:04,29.6,24.0,Standard,Asia-Pacific,Teen,2023-10-12
+SES-10094,USR-1140,CNT-109,Office Chaos,Comedy,Tablet,2026-07-19 10:27:05,15.9,24.0,Standard,Asia-Pacific,Adult,2023-10-12
+SES-10149,USR-1056,CNT-109,Office Chaos,Comedy,Smart TV,2026-12-09 14:23:48,22.4,24.0,Basic,North America,Adult,2023-10-12
+SES-10483,USR-1053,CNT-108,Paper Hearts,Drama,Smart TV,2026-01-14 19:00:52,21.0,45.0,Standard,Europe,Adult,2025-02-14
+SES-10832,USR-1233,CNT-119,Starlight Academy,Drama,Mobile,2026-04-18 20:44:57,18.5,44.0,Standard,Latin America,Adult,2026-06-15
+SES-10250,USR-1263,CNT-108,Paper Hearts,Drama,Mobile,2026-01-11 08:35:05,33.8,45.0,Premium,North America,Adult,2025-02-14
+SES-10341,USR-1265,CNT-120,Pixel Quest,Comedy,Smart TV,2026-06-05 07:29:55,14.1,22.0,Premium,Asia-Pacific,Adult,2025-04-01
+SES-10613,USR-1162,CNT-116,Rogue Protocol,Action,Smart TV,2026-04-27 13:54:36,116.4,132.0,Premium,Asia-Pacific,Kids,2025-12-18
+SES-10201,USR-1061,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-07-28 16:08:46,102.4,124.0,Premium,Asia-Pacific,Kids,2025-06-14
+SES-10092,USR-1071,CNT-118,Midnight Express 99,Thriller,Mobile,2026-01-21 19:55:23,43.7,49.0,Standard,Asia-Pacific,Adult,2025-10-30
+SES-10541,USR-1127,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-10-04 20:27:17,124.2,132.0,Standard,Asia-Pacific,Adult,2025-12-18
+SES-10443,USR-1100,CNT-110,The Last Cipher,Thriller,Smart TV,2026-12-03 20:33:19,40.2,110.0,Basic,North America,Teen,2026-04-03
+SES-10962,USR-1129,CNT-110,The Last Cipher,Thriller,Smart TV,2026-03-31 19:08:01,122.4,110.0,Standard,North America,Adult,2026-04-03
+SES-10281,USR-1089,CNT-117,Mind of a Champion,Documentary,Mobile,2026-10-02 21:58:39,61.1,90.0,Premium,Asia-Pacific,Adult,2025-07-09
+SES-10411,USR-1268,CNT-116,Rogue Protocol,Action,Mobile,2026-02-13 17:09:36,109.3,132.0,Standard,Europe,Kids,2025-12-18
+SES-10608,USR-1176,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-07-13 17:26:44,19.9,45.0,Premium,Latin America,Adult,2025-02-14
+SES-10599,USR-1098,CNT-110,The Last Cipher,Thriller,Smart TV,2026-03-19 13:15:55,79.4,110.0,Premium,Asia-Pacific,Adult,2026-04-03
+SES-10906,USR-1134,CNT-108,Paper Hearts,Drama,Smart TV,2026-03-21 19:02:42,37.4,45.0,Standard,Europe,Adult,2025-02-14
+SES-10336,USR-1131,CNT-116,Rogue Protocol,Action,Smart TV,2026-12-14 19:46:07,104.0,132.0,Premium,Asia-Pacific,Adult,2025-12-18
+SES-10851,USR-1251,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-07-03 22:39:02,34.1,50.0,Standard,Latin America,Adult,2026-05-01
+SES-10604,USR-1066,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-11-07 17:34:02,57.4,58.0,Premium,Europe,Adult,2025-11-15
+SES-10903,USR-1191,CNT-120,Pixel Quest,Comedy,Smart TV,2026-10-26 21:09:22,18.2,22.0,Premium,Europe,Teen,2025-04-01
+SES-10507,USR-1148,CNT-114,Golden Hour,Drama,Tablet,2026-01-19 22:24:26,58.6,98.0,Premium,Europe,Kids,2024-11-28
+SES-10735,USR-1077,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-02-26 11:45:03,129.8,124.0,Basic,Latin America,Adult,2025-06-14
+SES-10849,USR-1022,CNT-108,Paper Hearts,Drama,Mobile,2026-03-24 21:42:33,22.1,45.0,Standard,Asia-Pacific,Teen,2025-02-14
+SES-10093,USR-1053,CNT-114,Golden Hour,Drama,Laptop/Web,2026-07-20 21:18:05,56.0,98.0,Standard,Europe,Adult,2024-11-28
+SES-10725,USR-1022,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-04-06 18:25:47,42.0,49.0,Standard,Asia-Pacific,Teen,2025-10-30
+SES-10721,USR-1104,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-01-26 11:28:55,47.3,65.0,Premium,Latin America,Adult,2026-01-25
+SES-10842,USR-1275,CNT-119,Starlight Academy,Drama,Smart TV,2026-05-20 15:19:25,42.6,44.0,Standard,Asia-Pacific,Kids,2026-06-15
+SES-10891,USR-1105,CNT-103,Laugh Track City,Comedy,Mobile,2026-05-11 13:07:41,23.9,28.0,Basic,North America,Teen,2024-08-22
+SES-10576,USR-1162,CNT-108,Paper Hearts,Drama,Smart TV,2026-02-11 10:41:37,15.0,45.0,Premium,Asia-Pacific,Kids,2025-02-14
+SES-10574,USR-1146,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-07-31 17:12:00,29.8,50.0,Basic,North America,Teen,2026-05-01
+SES-10279,USR-1235,CNT-103,Laugh Track City,Comedy,Smart TV,2026-09-18 21:33:40,23.4,28.0,Premium,North America,Adult,2024-08-22
+SES-10280,USR-1199,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-08-16 09:22:54,27.7,50.0,Standard,Latin America,Adult,2026-05-01
+SES-10338,USR-1197,CNT-119,Starlight Academy,Drama,Mobile,2026-03-11 22:54:02,25.1,44.0,Standard,North America,Teen,2026-06-15
+SES-10228,USR-1039,CNT-119,Starlight Academy,Drama,Smart TV,2026-09-17 06:00:26,25.6,44.0,Premium,Asia-Pacific,Adult,2026-06-15
+SES-10009,USR-1005,CNT-119,Starlight Academy,Drama,Smart TV,2026-06-30 22:43:34,31.5,44.0,Basic,North America,Adult,2026-06-15
+SES-10086,USR-1270,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-05-11 21:39:08,30.4,58.0,Standard,Europe,Adult,2025-11-15
+SES-10731,USR-1104,CNT-118,Midnight Express 99,Thriller,Tablet,2026-02-05 13:44:41,38.6,49.0,Premium,Latin America,Adult,2025-10-30
+SES-10698,USR-1280,CNT-111,Culinary Trails,Documentary,Tablet,2026-04-11 19:39:46,18.5,42.0,Basic,Europe,Kids,2025-05-19
+SES-10169,USR-1279,CNT-108,Paper Hearts,Drama,Smart TV,2026-06-03 21:49:51,34.5,45.0,Premium,Europe,Adult,2025-02-14
+SES-10820,USR-1244,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-10-20 22:14:24,59.6,65.0,Premium,Europe,Adult,2026-01-25
+SES-10097,USR-1051,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-09-10 15:09:08,79.7,90.0,Premium,Asia-Pacific,Adult,2025-07-09
+SES-10342,USR-1160,CNT-107,Velocity Strike,Action,Smart TV,2026-08-03 18:23:12,100.5,115.0,Standard,Asia-Pacific,Teen,2026-02-20
+SES-10122,USR-1059,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-03-14 18:24:58,24.5,58.0,Premium,North America,Adult,2025-11-15
+SES-10157,USR-1154,CNT-110,The Last Cipher,Thriller,Tablet,2026-01-07 16:43:07,130.7,110.0,Standard,North America,Adult,2026-04-03
+SES-10932,USR-1040,CNT-111,Culinary Trails,Documentary,Mobile,2026-10-25 19:48:06,47.1,42.0,Standard,Asia-Pacific,Adult,2025-05-19
+SES-10629,USR-1244,CNT-110,The Last Cipher,Thriller,Mobile,2026-12-05 18:17:35,73.0,110.0,Premium,Europe,Adult,2026-04-03
+SES-10770,USR-1024,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-10-25 20:19:01,57.4,52.0,Standard,North America,Kids,2026-01-10
+SES-10471,USR-1216,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-11-06 11:08:44,33.7,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10558,USR-1085,CNT-105,Crown of Ashes,Drama,Smart TV,2026-07-19 19:13:09,44.9,62.0,Basic,Europe,Kids,2025-09-05
+SES-10294,USR-1180,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-08-26 19:10:39,49.3,49.0,Standard,Asia-Pacific,Adult,2025-10-30
+SES-10802,USR-1093,CNT-109,Office Chaos,Comedy,Smart TV,2026-06-14 19:28:24,17.0,24.0,Basic,Europe,Adult,2023-10-12
+SES-10728,USR-1028,CNT-114,Golden Hour,Drama,Smart TV,2026-02-25 18:41:28,87.9,98.0,Standard,Europe,Teen,2024-11-28
+SES-10165,USR-1273,CNT-107,Velocity Strike,Action,Mobile,2026-05-18 20:55:46,102.4,115.0,Premium,North America,Teen,2026-02-20
+SES-10729,USR-1257,CNT-103,Laugh Track City,Comedy,Mobile,2026-10-30 19:57:44,14.4,28.0,Basic,Latin America,Adult,2024-08-22
+SES-10283,USR-1262,CNT-108,Paper Hearts,Drama,Smart TV,2026-08-20 10:24:27,52.6,45.0,Standard,North America,Teen,2025-02-14
+SES-10365,USR-1229,CNT-118,Midnight Express 99,Thriller,Mobile,2026-01-14 19:39:15,40.3,49.0,Basic,Europe,Adult,2025-10-30
+SES-10311,USR-1001,CNT-105,Crown of Ashes,Drama,Mobile,2026-01-31 10:14:33,36.9,62.0,Standard,North America,Adult,2025-09-05
+SES-10511,USR-1039,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-03-09 20:07:24,109.1,124.0,Premium,Asia-Pacific,Adult,2025-06-14
+SES-10180,USR-1172,CNT-106,Wild Planet: Deep Blue,Documentary,Tablet,2026-09-07 18:31:56,57.6,48.0,Standard,Asia-Pacific,Teen,2024-12-01
+SES-10070,USR-1230,CNT-114,Golden Hour,Drama,Smart TV,2026-12-09 19:40:39,66.5,98.0,Standard,North America,Adult,2024-11-28
+SES-10914,USR-1143,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-02-02 18:28:43,129.5,124.0,Standard,North America,Teen,2025-06-14
+SES-10875,USR-1057,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-06-28 17:48:21,39.8,49.0,Basic,North America,Kids,2025-10-30
+SES-10670,USR-1092,CNT-112,Apex Predators,Action,Mobile,2026-08-05 17:06:49,50.8,55.0,Premium,North America,Adult,2026-03-11
+SES-10928,USR-1224,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-09-01 20:44:52,44.2,49.0,Standard,Europe,Teen,2025-10-30
+SES-10059,USR-1155,CNT-119,Starlight Academy,Drama,Smart TV,2026-10-26 10:16:18,39.3,44.0,Standard,North America,Adult,2026-06-15
+SES-10864,USR-1049,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-12-02 20:34:32,60.8,50.0,Standard,North America,Adult,2026-05-01
+SES-10976,USR-1157,CNT-103,Laugh Track City,Comedy,Mobile,2026-03-07 02:20:02,5.0,28.0,Premium,North America,Adult,2024-08-22
+SES-10823,USR-1273,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-11-24 17:58:41,60.0,50.0,Premium,North America,Teen,2026-05-01
+SES-10266,USR-1128,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-05-18 11:39:02,16.9,50.0,Standard,North America,Adult,2026-05-01
+SES-10750,USR-1182,CNT-119,Starlight Academy,Drama,Mobile,2026-08-27 19:33:46,13.1,44.0,Basic,North America,Adult,2026-06-15
+SES-10884,USR-1157,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-06-28 21:47:37,130.2,124.0,Premium,North America,Adult,2025-06-14
+SES-10381,USR-1173,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-02-22 23:46:27,25.8,48.0,Standard,North America,Adult,2024-12-01
+SES-10605,USR-1202,CNT-118,Midnight Express 99,Thriller,Mobile,2026-10-29 11:07:44,36.9,49.0,Premium,Asia-Pacific,Adult,2025-10-30
+SES-10667,USR-1213,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-11-05 20:52:39,68.8,90.0,Basic,North America,Adult,2025-07-09
+SES-10747,USR-1269,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-03-23 19:06:36,97.3,124.0,Standard,North America,Adult,2025-06-14
+SES-10712,USR-1104,CNT-118,Midnight Express 99,Thriller,Tablet,2026-05-01 20:57:33,35.1,49.0,Premium,Latin America,Adult,2025-10-30
+SES-10148,USR-1254,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-11-24 19:30:18,16.0,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10252,USR-1125,CNT-112,Apex Predators,Action,Smart TV,2026-03-07 20:10:08,56.2,55.0,Premium,Asia-Pacific,Adult,2026-03-11
+SES-10788,USR-1250,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-08-20 18:35:06,23.8,28.0,Standard,Europe,Adult,2024-08-22
+SES-10848,USR-1231,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-01-07 04:03:21,26.4,22.0,Premium,Europe,Adult,2025-04-01
+SES-10213,USR-1238,CNT-119,Starlight Academy,Drama,Mobile,2026-08-07 17:26:35,39.1,44.0,Standard,Latin America,Adult,2026-06-15
+SES-10441,USR-1158,CNT-108,Paper Hearts,Drama,Smart TV,2026-12-11 15:16:37,40.7,45.0,Standard,Europe,Adult,2025-02-14
+SES-10858,USR-1021,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-11-04 21:39:24,23.9,28.0,Premium,Asia-Pacific,Adult,2024-08-22
+SES-10331,USR-1090,CNT-103,Laugh Track City,Comedy,Mobile,2026-10-02 10:00:10,18.1,28.0,Premium,Asia-Pacific,Adult,2024-08-22
+SES-10963,USR-1028,CNT-117,Mind of a Champion,Documentary,Mobile,2026-07-13 20:11:24,62.9,90.0,Standard,Europe,Teen,2025-07-09
+SES-10277,USR-1102,CNT-109,Office Chaos,Comedy,Smart TV,2026-06-16 16:45:13,20.7,24.0,Standard,North America,Adult,2023-10-12
+SES-10781,USR-1201,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-09-16 15:55:56,106.5,124.0,Basic,Asia-Pacific,Adult,2025-06-14
+SES-10769,USR-1160,CNT-119,Starlight Academy,Drama,Smart TV,2026-09-24 21:55:05,30.0,44.0,Standard,Asia-Pacific,Teen,2026-06-15
+SES-10838,USR-1010,CNT-119,Starlight Academy,Drama,Smart TV,2026-02-27 19:00:59,26.4,44.0,Basic,Asia-Pacific,Adult,2026-06-15
+SES-10676,USR-1146,CNT-112,Apex Predators,Action,Smart TV,2026-07-21 10:56:19,35.7,55.0,Basic,North America,Teen,2026-03-11
+SES-10449,USR-1274,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-05-25 22:57:20,76.5,124.0,Premium,Asia-Pacific,Adult,2025-06-14
+SES-10985,USR-1222,CNT-114,Golden Hour,Drama,Mobile,2026-05-02 12:25:16,63.6,98.0,Basic,Asia-Pacific,Adult,2024-11-28
+SES-10688,USR-1043,CNT-110,The Last Cipher,Thriller,Smart TV,2026-10-17 06:25:16,81.1,110.0,Basic,Latin America,Teen,2026-04-03
+SES-10525,USR-1223,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-01-29 20:09:01,23.0,50.0,Premium,North America,Adult,2026-05-01
+SES-10304,USR-1112,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-11-17 12:17:20,19.5,22.0,Basic,Asia-Pacific,Teen,2025-04-01
+SES-10488,USR-1192,CNT-114,Golden Hour,Drama,Laptop/Web,2026-01-18 22:31:08,47.1,98.0,Premium,North America,Teen,2024-11-28
+SES-10720,USR-1017,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-01-06 22:26:14,32.7,45.0,Standard,Europe,Adult,2025-02-14
+SES-10812,USR-1027,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-04-24 21:39:01,36.2,50.0,Standard,North America,Adult,2026-05-01
+SES-10020,USR-1174,CNT-116,Rogue Protocol,Action,Tablet,2026-07-01 22:09:48,52.9,132.0,Standard,Latin America,Adult,2025-12-18
+SES-10325,USR-1035,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-03-25 05:03:50,34.7,58.0,Standard,Europe,Adult,2025-11-15
+SES-10261,USR-1237,CNT-119,Starlight Academy,Drama,Mobile,2026-03-23 17:18:53,18.4,44.0,Standard,North America,Adult,2026-06-15
+SES-10827,USR-1051,CNT-111,Culinary Trails,Documentary,Smart TV,2026-09-24 17:14:46,49.0,42.0,Premium,Asia-Pacific,Adult,2025-05-19
+SES-10410,USR-1204,CNT-111,Culinary Trails,Documentary,Laptop/Web,2026-11-29 14:29:58,36.3,42.0,Basic,Asia-Pacific,Adult,2025-05-19
+SES-10401,USR-1096,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-04-13 17:16:14,8.6,24.0,Premium,Asia-Pacific,Adult,2023-10-12
+SES-10980,USR-1154,CNT-108,Paper Hearts,Drama,Tablet,2026-06-19 12:40:54,41.5,45.0,Standard,North America,Adult,2025-02-14
+SES-10055,USR-1044,CNT-118,Midnight Express 99,Thriller,Mobile,2026-03-02 11:39:03,44.5,49.0,Premium,North America,Adult,2025-10-30
+SES-10947,USR-1124,CNT-110,The Last Cipher,Thriller,Smart TV,2026-01-27 08:37:48,53.3,110.0,Premium,Europe,Adult,2026-04-03
+SES-10151,USR-1198,CNT-110,The Last Cipher,Thriller,Mobile,2026-10-24 19:52:39,78.4,110.0,Basic,North America,Teen,2026-04-03
+SES-10679,USR-1071,CNT-105,Crown of Ashes,Drama,Laptop/Web,2026-12-12 19:14:16,59.8,62.0,Standard,Asia-Pacific,Adult,2025-09-05
+SES-10700,USR-1103,CNT-116,Rogue Protocol,Action,Tablet,2026-08-28 14:29:41,91.8,132.0,Standard,Latin America,Teen,2025-12-18
+SES-10687,USR-1259,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-06-17 14:25:09,39.9,52.0,Standard,North America,Kids,2026-01-10
+SES-10107,USR-1171,CNT-103,Laugh Track City,Comedy,Smart TV,2026-05-17 19:52:41,34.6,28.0,Basic,North America,Teen,2024-08-22
+SES-10707,USR-1257,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-01-25 19:56:24,20.8,48.0,Basic,Latin America,Adult,2024-12-01
+SES-10025,USR-1155,CNT-113,Echoes in Time,Sci-Fi,Tablet,2026-02-15 10:02:19,30.5,50.0,Standard,North America,Adult,2026-05-01
+SES-10895,USR-1189,CNT-116,Rogue Protocol,Action,Smart TV,2026-09-27 21:56:04,148.4,132.0,Premium,Asia-Pacific,Adult,2025-12-18
+SES-10534,USR-1003,CNT-112,Apex Predators,Action,Smart TV,2026-06-03 18:05:19,30.4,55.0,Premium,North America,Adult,2026-03-11
+SES-10797,USR-1163,CNT-114,Golden Hour,Drama,Mobile,2026-06-07 16:34:13,62.7,98.0,Standard,Asia-Pacific,Adult,2024-11-28
+SES-10083,USR-1048,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-06-14 18:01:23,57.3,50.0,Standard,North America,Teen,2026-05-01
+SES-10822,USR-1230,CNT-108,Paper Hearts,Drama,Smart TV,2026-05-03 22:43:02,50.9,45.0,Standard,North America,Adult,2025-02-14
+SES-10841,USR-1277,CNT-105,Crown of Ashes,Drama,Mobile,2026-05-30 22:52:49,39.5,62.0,Standard,Asia-Pacific,Teen,2025-09-05
+SES-10614,USR-1051,CNT-114,Golden Hour,Drama,Laptop/Web,2026-01-24 12:16:30,46.0,98.0,Premium,Asia-Pacific,Adult,2024-11-28
+SES-10380,USR-1270,CNT-118,Midnight Express 99,Thriller,Mobile,2026-01-29 16:42:25,21.9,49.0,Standard,Europe,Adult,2025-10-30
+SES-10077,USR-1225,CNT-120,Pixel Quest,Comedy,Smart TV,2026-07-23 18:10:23,18.5,22.0,Premium,North America,Adult,2025-04-01
+SES-10389,USR-1056,CNT-115,Standup Live: Unfiltered,Comedy,Tablet,2026-01-19 16:46:26,62.9,65.0,Basic,North America,Adult,2026-01-25
+SES-10407,USR-1230,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-03-06 23:51:12,72.6,124.0,Standard,North America,Adult,2025-06-14
+SES-10292,USR-1127,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-01-13 17:22:55,29.8,48.0,Standard,Asia-Pacific,Adult,2024-12-01
+SES-10111,USR-1098,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-12-01 20:55:41,19.1,48.0,Premium,Asia-Pacific,Adult,2024-12-01
+SES-10625,USR-1049,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-12-08 18:03:01,58.4,52.0,Standard,North America,Adult,2026-01-10
+SES-10942,USR-1058,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-10-28 18:27:02,52.6,52.0,Standard,Europe,Teen,2026-01-10
+SES-10754,USR-1104,CNT-114,Golden Hour,Drama,Mobile,2026-04-09 21:19:19,89.5,98.0,Premium,Latin America,Adult,2024-11-28
+SES-10247,USR-1127,CNT-114,Golden Hour,Drama,Laptop/Web,2026-02-01 14:24:45,61.3,98.0,Standard,Asia-Pacific,Adult,2024-11-28
+SES-10146,USR-1264,CNT-110,The Last Cipher,Thriller,Tablet,2026-12-08 15:01:05,102.0,110.0,Standard,Latin America,Adult,2026-04-03
+SES-10129,USR-1067,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-02-03 07:25:45,33.7,50.0,Premium,Asia-Pacific,Kids,2026-05-01
+SES-10960,USR-1140,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-11-08 19:25:22,49.5,65.0,Standard,Asia-Pacific,Adult,2026-01-25
+SES-10623,USR-1231,CNT-108,Paper Hearts,Drama,Smart TV,2026-03-13 21:08:46,55.5,45.0,Premium,Europe,Adult,2025-02-14
+SES-10952,USR-1267,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-10-24 16:18:35,23.1,28.0,Standard,Asia-Pacific,Adult,2024-08-22
+SES-10925,USR-1002,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-04-27 22:53:40,117.6,124.0,Basic,Asia-Pacific,Adult,2025-06-14
+SES-10487,USR-1114,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-05-18 21:51:18,28.3,58.0,Standard,Asia-Pacific,Adult,2025-11-15
+SES-10888,USR-1278,CNT-112,Apex Predators,Action,Laptop/Web,2026-03-22 21:05:39,36.0,55.0,Standard,Europe,Adult,2026-03-11
+SES-10091,USR-1196,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-06-12 22:52:12,84.0,110.0,Basic,Europe,Adult,2026-04-03
+SES-10206,USR-1025,CNT-105,Crown of Ashes,Drama,Smart TV,2026-01-18 17:14:34,38.0,62.0,Premium,North America,Adult,2025-09-05
+SES-10956,USR-1252,CNT-114,Golden Hour,Drama,Smart TV,2026-06-03 17:42:43,104.4,98.0,Standard,Latin America,Adult,2024-11-28
+SES-10171,USR-1246,CNT-105,Crown of Ashes,Drama,Mobile,2026-11-18 18:59:35,26.5,62.0,Standard,Europe,Adult,2025-09-05
+SES-10898,USR-1012,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-09-23 18:08:30,40.9,48.0,Premium,Europe,Adult,2024-12-01
+SES-10057,USR-1263,CNT-103,Laugh Track City,Comedy,Mobile,2026-06-16 09:43:43,12.3,28.0,Premium,North America,Adult,2024-08-22
+SES-10405,USR-1121,CNT-110,The Last Cipher,Thriller,Smart TV,2026-01-31 17:54:45,79.3,110.0,Premium,North America,Adult,2026-04-03
+SES-10242,USR-1200,CNT-114,Golden Hour,Drama,Smart TV,2026-07-29 15:48:47,77.9,98.0,Standard,North America,Kids,2024-11-28
+SES-10600,USR-1118,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-04-07 21:22:09,103.0,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10347,USR-1106,CNT-111,Culinary Trails,Documentary,Mobile,2026-04-03 17:03:09,12.1,42.0,Premium,Europe,Adult,2025-05-19
+SES-10098,USR-1242,CNT-114,Golden Hour,Drama,Mobile,2026-02-23 20:30:28,70.1,98.0,Standard,Latin America,Kids,2024-11-28
+SES-10117,USR-1181,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-06-18 14:50:03,40.6,50.0,Premium,Latin America,Adult,2026-05-01
+SES-10202,USR-1002,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-04-26 18:46:34,51.4,65.0,Basic,Asia-Pacific,Adult,2026-01-25
+SES-10867,USR-1146,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-04-08 15:51:56,100.3,124.0,Basic,North America,Teen,2025-06-14
+SES-10480,USR-1252,CNT-107,Velocity Strike,Action,Smart TV,2026-05-09 23:03:32,122.6,115.0,Standard,Latin America,Adult,2026-02-20
+SES-10324,USR-1188,CNT-111,Culinary Trails,Documentary,Smart TV,2026-03-09 20:49:04,52.5,42.0,Standard,Europe,Adult,2025-05-19
+SES-10194,USR-1262,CNT-109,Office Chaos,Comedy,Mobile,2026-01-22 17:32:26,8.1,24.0,Standard,North America,Teen,2023-10-12
+SES-10444,USR-1078,CNT-103,Laugh Track City,Comedy,Tablet,2026-03-19 15:36:57,20.1,28.0,Basic,Europe,Adult,2024-08-22
+SES-10795,USR-1190,CNT-119,Starlight Academy,Drama,Tablet,2026-01-21 00:35:52,21.1,44.0,Premium,Asia-Pacific,Teen,2026-06-15
+SES-10455,USR-1068,CNT-105,Crown of Ashes,Drama,Smart TV,2026-01-09 19:10:07,43.6,62.0,Premium,Asia-Pacific,Adult,2025-09-05
+SES-10529,USR-1024,CNT-114,Golden Hour,Drama,Smart TV,2026-01-29 16:32:06,86.0,98.0,Standard,North America,Kids,2024-11-28
+SES-10785,USR-1212,CNT-105,Crown of Ashes,Drama,Smart TV,2026-04-05 19:30:24,58.5,62.0,Basic,North America,Adult,2025-09-05
+SES-10551,USR-1075,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-07-07 22:02:14,49.5,65.0,Standard,Asia-Pacific,Adult,2026-01-25
+SES-10798,USR-1244,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-08-04 16:59:23,25.3,28.0,Premium,Europe,Adult,2024-08-22
+SES-10988,USR-1138,CNT-119,Starlight Academy,Drama,Tablet,2026-07-26 21:54:49,41.8,44.0,Premium,Asia-Pacific,Adult,2026-06-15
+SES-10970,USR-1250,CNT-116,Rogue Protocol,Action,Mobile,2026-08-09 20:42:35,38.6,132.0,Standard,Europe,Adult,2025-12-18
+SES-10297,USR-1264,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-09-21 21:08:48,21.0,22.0,Standard,Latin America,Adult,2025-04-01
+SES-10873,USR-1233,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-05-26 10:46:12,37.8,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10602,USR-1278,CNT-120,Pixel Quest,Comedy,Mobile,2026-11-26 18:39:20,9.2,22.0,Standard,Europe,Adult,2025-04-01
+SES-10982,USR-1206,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-08-31 20:05:45,111.2,132.0,Standard,Asia-Pacific,Adult,2025-12-18
+SES-10396,USR-1277,CNT-105,Crown of Ashes,Drama,Smart TV,2026-04-20 14:06:03,44.4,62.0,Standard,Asia-Pacific,Teen,2025-09-05
+SES-10427,USR-1114,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-09-21 12:41:26,20.4,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10800,USR-1009,CNT-103,Laugh Track City,Comedy,Smart TV,2026-12-10 18:27:08,23.1,28.0,Premium,North America,Adult,2024-08-22
+SES-10560,USR-1059,CNT-110,The Last Cipher,Thriller,Mobile,2026-07-05 18:37:10,59.9,110.0,Premium,North America,Adult,2026-04-03
+SES-10526,USR-1170,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-01-29 06:50:16,11.5,58.0,Standard,North America,Adult,2025-11-15
+SES-10946,USR-1143,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-05-16 16:54:32,21.3,44.0,Standard,North America,Teen,2026-06-15
+SES-10015,USR-1113,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-08-30 13:48:46,16.3,50.0,Basic,Asia-Pacific,Adult,2026-05-01
+SES-10253,USR-1138,CNT-110,The Last Cipher,Thriller,Smart TV,2026-01-25 11:17:26,137.5,110.0,Premium,Asia-Pacific,Adult,2026-04-03
+SES-10239,USR-1039,CNT-114,Golden Hour,Drama,Smart TV,2026-04-19 22:36:42,66.1,98.0,Premium,Asia-Pacific,Adult,2024-11-28
+SES-10121,USR-1040,CNT-112,Apex Predators,Action,Smart TV,2026-07-25 16:20:41,54.7,55.0,Standard,Asia-Pacific,Adult,2026-03-11
+SES-10286,USR-1005,CNT-110,The Last Cipher,Thriller,Mobile,2026-03-17 21:35:32,17.8,110.0,Basic,North America,Adult,2026-04-03
+SES-10555,USR-1090,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-05-28 16:41:57,36.9,45.0,Premium,Asia-Pacific,Adult,2025-02-14
+SES-10197,USR-1278,CNT-120,Pixel Quest,Comedy,Smart TV,2026-12-14 07:59:30,13.8,22.0,Standard,Europe,Adult,2025-04-01
+SES-10346,USR-1172,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-09-13 16:47:46,50.5,58.0,Standard,Asia-Pacific,Teen,2025-11-15
+SES-10546,USR-1208,CNT-116,Rogue Protocol,Action,Mobile,2026-03-24 22:35:16,59.5,132.0,Basic,North America,Adult,2025-12-18
+SES-10251,USR-1167,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-01-05 14:24:49,26.6,,Standard,North America,Adult,2025-10-30
+SES-10646,USR-1227,CNT-105,Crown of Ashes,Drama,Smart TV,2026-01-14 12:47:49,47.1,62.0,Basic,North America,Adult,2025-09-05
+SES-10809,USR-1006,CNT-110,The Last Cipher,Thriller,Smart TV,2026-07-19 22:36:46,120.6,110.0,Standard,North America,Adult,2026-04-03
+SES-10413,USR-1177,CNT-118,Midnight Express 99,Thriller,Mobile,2026-04-13 16:31:36,13.1,49.0,Basic,North America,Adult,2025-10-30
+SES-10486,USR-1243,CNT-114,Golden Hour,Drama,Laptop/Web,2026-05-22 20:07:06,39.1,98.0,Standard,North America,Adult,2024-11-28
+SES-10431,USR-1204,CNT-112,Apex Predators,Action,Laptop/Web,2026-01-03 18:42:53,25.1,55.0,Basic,Asia-Pacific,Adult,2026-03-11
+SES-10773,USR-1008,CNT-120,Pixel Quest,Comedy,Smart TV,2026-08-06 18:13:34,21.1,22.0,Standard,North America,Adult,2025-04-01
+SES-10748,USR-1271,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-07-07 20:38:59,12.3,22.0,Standard,North America,Adult,2025-04-01
+SES-10291,USR-1022,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-06-21 19:27:06,44.9,65.0,Standard,Asia-Pacific,Teen,2026-01-25
+SES-10017,USR-1187,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-02-05 22:20:47,38.8,65.0,Premium,North America,Adult,2026-01-25
+SES-10159,USR-1136,CNT-120,Pixel Quest,Comedy,Smart TV,2026-11-01 23:37:36,12.3,22.0,Basic,North America,Adult,2025-04-01
+SES-10244,USR-1175,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-08-27 22:25:49,50.5,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10067,USR-1059,CNT-111,Culinary Trails,Documentary,Laptop/Web,2026-03-17 22:22:22,30.4,42.0,Premium,North America,Adult,2025-05-19
+SES-10904,USR-1086,CNT-113,Echoes in Time,Sci-Fi,Tablet,2026-03-04 20:18:11,52.3,50.0,Premium,North America,Adult,2026-05-01
+SES-10360,USR-1206,CNT-108,Paper Hearts,Drama,Mobile,2026-09-02 22:05:37,19.9,45.0,Standard,Asia-Pacific,Adult,2025-02-14
+SES-10931,USR-1215,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-05-19 06:18:33,25.6,50.0,Standard,North America,Teen,2026-05-01
+SES-10632,USR-1117,CNT-116,Rogue Protocol,Action,Smart TV,2026-06-21 15:26:16,152.7,132.0,Standard,Europe,Kids,2025-12-18
+SES-10505,USR-1278,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-11-13 17:39:55,28.3,58.0,Standard,Europe,Adult,2025-11-15
+SES-10473,USR-1195,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-08-26 03:43:56,49.7,132.0,Premium,North America,Teen,2025-12-18
+SES-10941,USR-1073,CNT-114,Golden Hour,Drama,Mobile,2026-04-30 10:08:05,32.3,98.0,Standard,Asia-Pacific,Adult,2024-11-28
+SES-10578,USR-1212,CNT-111,Culinary Trails,Documentary,Mobile,2026-08-05 18:23:35,35.4,42.0,Basic,North America,Adult,2025-05-19
+SES-10958,USR-1087,CNT-102,Shadows of Mumbai,Thriller,Tablet,2026-03-19 15:38:54,44.2,52.0,Standard,Latin America,Teen,2026-01-10
+SES-10522,USR-1099,CNT-107,Velocity Strike,Action,Mobile,2026-02-01 22:10:49,90.4,115.0,Premium,Europe,Adult,2026-02-20
+SES-10854,USR-1255,CNT-112,Apex Predators,Action,Mobile,2026-08-28 12:51:12,52.1,55.0,Premium,North America,Adult,2026-03-11
+SES-10531,USR-1016,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-07-27 12:47:25,98.3,110.0,Basic,North America,Adult,2026-04-03
+SES-10409,USR-1133,CNT-107,Velocity Strike,Action,Smart TV,2026-10-10 22:04:05,97.3,115.0,Standard,Europe,Adult,2026-02-20
+SES-10666,USR-1041,CNT-110,The Last Cipher,Thriller,Tablet,2026-09-06 07:35:47,84.2,110.0,Premium,Europe,Teen,2026-04-03
+SES-10852,USR-1067,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-09-03 06:19:52,35.2,58.0,Premium,Asia-Pacific,Kids,2025-11-15
+SES-10433,USR-1142,CNT-105,Crown of Ashes,Drama,Smart TV,2026-10-04 22:41:19,47.2,62.0,Standard,Europe,Adult,2025-09-05
+SES-10432,USR-1145,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-02-11 18:21:17,6.7,48.0,Basic,Latin America,Adult,2024-12-01
+SES-10485,USR-1187,CNT-117,Mind of a Champion,Documentary,Mobile,2026-11-14 12:29:21,41.5,90.0,Premium,North America,Adult,2025-07-09
+SES-10152,USR-1061,CNT-103,Laugh Track City,Comedy,Mobile,2026-02-07 17:50:21,20.6,28.0,Premium,Asia-Pacific,Kids,2024-08-22
+SES-10328,USR-1105,CNT-120,Pixel Quest,Comedy,Mobile,2026-03-02 18:25:37,18.7,22.0,Basic,North America,Teen,2025-04-01
+SES-10257,USR-1070,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-08-23 22:12:30,52.7,48.0,Basic,Europe,Kids,2024-12-01
+SES-10312,USR-1005,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-05-14 21:55:27,53.6,58.0,Basic,North America,Adult,2025-11-15
+SES-10784,USR-1055,CNT-107,Velocity Strike,Action,Mobile,2026-09-10 07:19:34,92.3,115.0,Basic,Latin America,Teen,2026-02-20
+SES-10305,USR-1173,CNT-111,Culinary Trails,Documentary,Smart TV,2026-02-20 19:31:50,34.2,42.0,Standard,North America,Adult,2025-05-19
+SES-10414,USR-1020,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-06-06 10:38:43,120.2,124.0,Premium,North America,Adult,2025-06-14
+SES-10134,USR-1178,CNT-119,Starlight Academy,Drama,Smart TV,2026-07-21 22:54:05,40.7,44.0,Standard,Europe,Adult,2026-06-15
+SES-10032,USR-1125,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-11-02 19:04:53,26.1,22.0,Premium,Asia-Pacific,Adult,2025-04-01
+SES-10766,USR-1257,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-05-13 22:46:55,58.8,124.0,Basic,Latin America,Adult,2025-06-14
+SES-10459,USR-1005,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-09-14 09:33:17,24.6,48.0,Basic,North America,Adult,2024-12-01
+SES-10162,USR-1010,CNT-109,Office Chaos,Comedy,Smart TV,2026-06-12 10:44:13,23.8,24.0,Basic,Asia-Pacific,Adult,2023-10-12
+SES-10340,USR-1040,CNT-112,Apex Predators,Action,Smart TV,2026-02-16 18:57:03,38.3,55.0,Standard,Asia-Pacific,Adult,2026-03-11
+SES-10287,USR-1210,CNT-114,Golden Hour,Drama,Smart TV,2026-06-11 20:28:31,77.1,98.0,Basic,Europe,Teen,2024-11-28
+SES-10249,USR-1228,CNT-108,Paper Hearts,Drama,Mobile,2026-04-15 09:05:11,49.1,45.0,Basic,North America,Adult,2025-02-14
+SES-10919,USR-1084,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-06-14 20:26:08,83.5,132.0,Standard,North America,Teen,2025-12-18
+SES-10580,USR-1061,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-06-23 21:10:06,69.7,65.0,Premium,Asia-Pacific,Kids,2026-01-25
+SES-10816,USR-1249,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-07-24 21:21:05,47.5,124.0,Standard,Latin America,Teen,2025-06-14
+SES-10916,USR-1029,CNT-119,Starlight Academy,Drama,Mobile,2026-05-21 17:45:54,31.7,44.0,Standard,North America,Kids,2026-06-15
+SES-10002,USR-1274,CNT-108,Paper Hearts,Drama,Mobile,2026-05-03 19:56:48,27.7,45.0,Premium,Asia-Pacific,Adult,2025-02-14
+SES-10737,USR-1104,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-10-25 13:29:31,46.5,58.0,Premium,Latin America,Adult,2025-11-15
+SES-10208,USR-1165,CNT-105,Crown of Ashes,Drama,Smart TV,2026-12-07 10:42:33,57.8,62.0,Standard,North America,Adult,2025-09-05
+SES-10630,USR-1277,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-08-21 18:47:40,124.3,124.0,Standard,Asia-Pacific,Teen,2025-06-14
+SES-10912,USR-1060,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-06-05 19:14:28,41.7,48.0,Standard,Europe,Adult,2024-12-01
+SES-10830,USR-1067,CNT-108,Paper Hearts,Drama,Tablet,2026-10-24 22:36:51,30.3,45.0,Premium,Asia-Pacific,Kids,2025-02-14
+SES-10839,USR-1200,CNT-105,Crown of Ashes,Drama,Smart TV,2026-09-29 15:25:36,64.3,62.0,Standard,North America,Kids,2025-09-05
+SES-10265,USR-1185,CNT-114,Golden Hour,Drama,Smart TV,2026-11-12 18:40:58,74.9,98.0,Basic,Asia-Pacific,Teen,2024-11-28
+SES-10275,USR-1082,CNT-107,Velocity Strike,Action,Smart TV,2026-06-15 22:14:51,69.5,115.0,Premium,North America,Adult,2026-02-20
+SES-10071,USR-1162,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-01-27 18:40:19,102.5,124.0,Premium,Asia-Pacific,Kids,2025-06-14
+SES-10641,USR-1053,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-02-18 20:46:00,35.8,48.0,Standard,Europe,Adult,2024-12-01
+SES-10445,USR-1235,CNT-103,Laugh Track City,Comedy,Mobile,2026-12-01 20:49:05,9.1,28.0,Premium,North America,Adult,2024-08-22
+SES-10826,USR-1093,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-01-05 20:53:04,54.7,48.0,Basic,Europe,Adult,2024-12-01
+SES-10099,USR-1041,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-03-25 21:35:46,37.8,58.0,Premium,Europe,Teen,2025-11-15
+SES-10845,USR-1200,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-09-02 20:31:05,34.3,44.0,Standard,North America,Kids,2026-06-15
+SES-10022,USR-1136,CNT-111,Culinary Trails,Documentary,Smart TV,2026-06-26 16:47:43,32.4,42.0,Basic,North America,Adult,2025-05-19
+SES-10706,USR-1010,CNT-107,Velocity Strike,Action,Tablet,2026-05-17 16:19:15,101.8,115.0,Basic,Asia-Pacific,Adult,2026-02-20
+SES-10415,USR-1020,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-12-08 15:15:03,36.9,45.0,Premium,North America,Adult,2025-02-14
+SES-10518,USR-1005,CNT-103,Laugh Track City,Comedy,Mobile,2026-05-15 17:57:41,11.4,28.0,Basic,North America,Adult,2024-08-22
+SES-10150,USR-1024,CNT-108,Paper Hearts,Drama,Smart TV,2026-08-10 19:23:35,39.8,45.0,Standard,North America,Kids,2025-02-14
+SES-10648,USR-1022,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-08-02 18:16:30,41.4,65.0,Standard,Asia-Pacific,Teen,2026-01-25
+SES-10355,USR-1047,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-09-24 15:45:44,80.0,124.0,Premium,North America,Adult,2025-06-14
+SES-10929,USR-1263,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-01-07 21:10:37,75.7,65.0,Premium,North America,Adult,2026-01-25
+SES-10053,USR-1206,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-10-15 19:01:05,30.0,52.0,Standard,Asia-Pacific,Adult,2026-01-10
+SES-10199,USR-1192,CNT-120,Pixel Quest,Comedy,Smart TV,2026-05-29 17:58:58,18.3,22.0,Premium,North America,Teen,2025-04-01
+SES-10123,USR-1135,CNT-116,Rogue Protocol,Action,Mobile,2026-10-01 17:39:18,132.1,132.0,Standard,Latin America,Teen,2025-12-18
+SES-10204,USR-1058,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-09-14 17:49:59,57.6,58.0,Standard,Europe,Teen,2025-11-15
+SES-10068,USR-1076,CNT-105,Crown of Ashes,Drama,Smart TV,2026-02-26 13:11:38,64.5,62.0,Standard,Europe,Teen,2025-09-05
+SES-10224,USR-1169,CNT-105,Crown of Ashes,Drama,Mobile,2026-08-10 21:31:35,15.3,62.0,Basic,Asia-Pacific,Adult,2025-09-05
+SES-10128,USR-1253,CNT-101,The Silent Meridian,Sci-Fi,Tablet,2026-08-04 19:29:51,35.0,58.0,Standard,Europe,Adult,2025-11-15
+SES-10656,USR-1069,CNT-105,Crown of Ashes,Drama,Smart TV,2026-01-16 18:28:35,51.6,62.0,Standard,North America,Adult,2025-09-05
+SES-10140,USR-1153,CNT-109,Office Chaos,Comedy,Mobile,2026-09-25 07:28:26,8.2,24.0,Premium,Europe,Adult,2023-10-12
+SES-10418,USR-1227,CNT-116,Rogue Protocol,Action,Mobile,2026-05-05 14:26:38,89.6,132.0,Basic,North America,Adult,2025-12-18
+SES-10219,USR-1105,CNT-108,Paper Hearts,Drama,Smart TV,2026-04-03 19:49:18,32.1,45.0,Basic,North America,Teen,2025-02-14
+SES-10547,USR-1277,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-10-29 10:25:14,96.6,110.0,Standard,Asia-Pacific,Teen,2026-04-03
+SES-10158,USR-1158,CNT-116,Rogue Protocol,Action,Mobile,2026-10-09 21:40:01,101.4,132.0,Standard,Europe,Adult,2025-12-18
+SES-10095,USR-1114,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-12-10 16:01:26,66.0,90.0,Standard,Asia-Pacific,Adult,2025-07-09
+SES-10256,USR-1195,CNT-116,Rogue Protocol,Action,Laptop/Web,2026-05-08 17:27:52,82.3,132.0,Premium,North America,Teen,2025-12-18
+SES-10964,USR-1168,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-08-30 19:48:04,102.6,124.0,Basic,Europe,Adult,2025-06-14
+SES-10644,USR-1075,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-10-29 16:34:30,28.4,58.0,Standard,Asia-Pacific,Adult,2025-11-15
+SES-10739,USR-1244,CNT-109,Office Chaos,Comedy,Smart TV,2026-06-21 08:38:00,28.5,24.0,Premium,Europe,Adult,2023-10-12
+SES-10040,USR-1056,CNT-110,The Last Cipher,Thriller,Mobile,2026-06-22 07:05:20,76.9,110.0,Basic,North America,Adult,2026-04-03
+SES-10131,USR-1038,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-09-22 18:08:56,8.8,24.0,Standard,Europe,Adult,2023-10-12
+SES-10983,USR-1049,CNT-112,Apex Predators,Action,Mobile,2026-04-17 07:51:33,22.5,55.0,Standard,North America,Adult,2026-03-11
+SES-10190,USR-1242,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-11-08 20:13:48,31.6,65.0,Standard,Latin America,Kids,2026-01-25
+SES-10938,USR-1236,CNT-119,Starlight Academy,Drama,Mobile,2026-02-15 21:59:01,36.4,44.0,Standard,Asia-Pacific,Adult,2026-06-15
+SES-10590,USR-1179,CNT-107,Velocity Strike,Action,Mobile,2026-11-13 14:38:12,50.1,115.0,Standard,Asia-Pacific,Adult,2026-02-20
+SES-10403,USR-1278,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-10-21 19:35:03,33.4,45.0,Standard,Europe,Adult,2025-02-14
+SES-10761,USR-1016,CNT-107,Velocity Strike,Action,Mobile,2026-05-26 19:53:10,58.2,115.0,Basic,North America,Adult,2026-02-20
+SES-10039,USR-1155,CNT-109,Office Chaos,Comedy,Smart TV,2026-01-13 07:30:54,12.7,24.0,Standard,North America,Adult,2023-10-12
+SES-10243,USR-1041,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-05-15 06:27:14,94.7,110.0,Premium,Europe,Teen,2026-04-03
+SES-10354,USR-1184,CNT-120,Pixel Quest,Comedy,Laptop/Web,2026-03-22 17:29:16,15.4,22.0,Basic,Asia-Pacific,Adult,2025-04-01
+SES-10621,USR-1176,CNT-105,Crown of Ashes,Drama,Mobile,2026-05-04 19:45:17,28.0,62.0,Premium,Latin America,Adult,2025-09-05
+SES-10651,USR-1125,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-01-17 19:44:30,64.5,58.0,Premium,Asia-Pacific,Adult,2025-11-15
+SES-10535,USR-1177,CNT-105,Crown of Ashes,Drama,Smart TV,2026-09-08 21:09:10,41.9,62.0,Basic,North America,Adult,2025-09-05
+SES-10504,USR-1147,CNT-114,Golden Hour,Drama,Smart TV,2026-02-26 21:44:50,92.5,98.0,Standard,Asia-Pacific,Adult,2024-11-28
+SES-10160,USR-1027,CNT-112,Apex Predators,Action,Laptop/Web,2026-03-08 18:46:39,49.4,55.0,Standard,North America,Adult,2026-03-11
+SES-10395,USR-1052,CNT-107,Velocity Strike,Action,Tablet,2026-03-15 17:35:46,117.7,115.0,Standard,North America,Adult,2026-02-20
+SES-10538,USR-1250,CNT-119,Starlight Academy,Drama,Smart TV,2026-05-19 10:41:15,32.4,44.0,Standard,Europe,Adult,2026-06-15
+SES-10696,USR-1076,CNT-118,Midnight Express 99,Thriller,Laptop/Web,2026-11-15 14:21:44,32.6,49.0,Standard,Europe,Teen,2025-10-30
+SES-10241,USR-1204,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-04-27 11:15:36,24.2,44.0,Basic,Asia-Pacific,Adult,2026-06-15
+SES-10014,USR-1255,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-04-22 20:14:38,25.3,90.0,Premium,North America,Adult,2025-07-09
+SES-10658,USR-1083,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-03-02 17:52:16,33.5,52.0,Basic,Europe,Adult,2026-01-10
+SES-10476,USR-1115,CNT-120,Pixel Quest,Comedy,Mobile,2026-09-18 21:33:33,12.9,22.0,Basic,North America,Adult,2025-04-01
+SES-10892,USR-1108,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-10-23 13:22:57,60.6,65.0,Premium,Asia-Pacific,Teen,2026-01-25
+SES-10885,USR-1233,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-02-23 21:25:11,21.7,24.0,Standard,Latin America,Adult,2023-10-12
+SES-10315,USR-1074,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-08-07 00:41:10,50.8,52.0,Standard,Latin America,Adult,2026-01-10
+SES-10362,USR-1048,CNT-119,Starlight Academy,Drama,Tablet,2026-11-19 21:07:02,48.7,44.0,Standard,North America,Teen,2026-06-15
+SES-10591,USR-1207,CNT-112,Apex Predators,Action,Mobile,2026-04-12 11:32:06,36.7,55.0,Premium,North America,Adult,2026-03-11
+SES-10321,USR-1097,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-04-25 19:50:57,49.6,65.0,Standard,North America,Adult,2026-01-25
+SES-10901,USR-1168,CNT-110,The Last Cipher,Thriller,Mobile,2026-09-16 20:53:35,81.6,110.0,Basic,Europe,Adult,2026-04-03
+SES-10990,USR-1154,CNT-117,Mind of a Champion,Documentary,Smart TV,2026-06-09 15:53:58,74.3,90.0,Standard,North America,Adult,2025-07-09
+SES-10673,USR-1227,CNT-119,Starlight Academy,Drama,Smart TV,2026-05-03 19:20:54,,44.0,Basic,North America,Adult,2026-06-15
+SES-10565,USR-1113,CNT-117,Mind of a Champion,Documentary,Laptop/Web,2026-08-22 10:37:52,92.5,90.0,Basic,Asia-Pacific,Adult,2025-07-09
+SES-10356,USR-1111,CNT-117,Mind of a Champion,Documentary,Tablet,2026-05-08 10:45:15,44.9,90.0,Premium,North America,Teen,2025-07-09
+SES-10035,USR-1057,CNT-114,Golden Hour,Drama,Laptop/Web,2026-01-11 10:22:50,91.9,98.0,Basic,North America,Kids,2024-11-28
+SES-10335,USR-1234,CNT-111,Culinary Trails,Documentary,Smart TV,2026-01-22 18:36:10,43.5,42.0,Standard,Asia-Pacific,Kids,2025-05-19
+SES-10689,USR-1257,CNT-109,Office Chaos,Comedy,Mobile,2026-09-29 10:08:30,19.9,24.0,Basic,Latin America,Adult,2023-10-12
+SES-10377,USR-1252,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-01-22 13:14:01,50.3,58.0,Standard,Latin America,Adult,2025-11-15
+SES-10185,USR-1128,CNT-101,The Silent Meridian,Sci-Fi,Tablet,2026-05-29 13:48:17,39.8,58.0,Standard,North America,Adult,2025-11-15
+SES-10824,USR-1172,CNT-105,Crown of Ashes,Drama,Smart TV,2026-11-08 08:41:37,45.9,62.0,Standard,Asia-Pacific,Teen,2025-09-05
+SES-10424,USR-1016,CNT-105,Crown of Ashes,Drama,Mobile,2026-07-09 19:11:55,55.4,62.0,Basic,North America,Adult,2025-09-05
+SES-10326,USR-1147,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-07-14 20:27:44,27.6,50.0,Standard,Asia-Pacific,Adult,2026-05-01
+SES-10188,USR-1160,CNT-114,Golden Hour,Drama,Mobile,2026-09-06 22:18:23,61.9,98.0,Standard,Asia-Pacific,Teen,2024-11-28
+SES-10285,USR-1148,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-05-03 21:39:03,33.6,28.0,Premium,Europe,Kids,2024-08-22
+SES-10392,USR-1134,CNT-119,Starlight Academy,Drama,Smart TV,2026-01-29 15:56:24,40.8,44.0,Standard,Europe,Adult,2026-06-15
+SES-10951,USR-1264,CNT-105,Crown of Ashes,Drama,Mobile,2026-02-13 20:20:07,36.6,62.0,Standard,Latin America,Adult,2025-09-05
+SES-10166,USR-1136,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-03-16 22:17:35,45.5,50.0,Basic,North America,Adult,2026-05-01
+SES-10348,USR-1048,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-03-31 22:33:26,17.3,58.0,Standard,North America,Teen,2025-11-15
+SES-10299,USR-1075,CNT-114,Golden Hour,Drama,Smart TV,2026-11-18 13:53:43,97.9,98.0,Standard,Asia-Pacific,Adult,2024-11-28
+SES-10536,USR-1130,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-03-12 20:36:54,103.0,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10230,USR-1248,CNT-114,Golden Hour,Drama,Smart TV,2026-01-07 00:35:26,95.0,98.0,Premium,North America,Adult,2024-11-28
+SES-10860,USR-1146,CNT-108,Paper Hearts,Drama,Smart TV,2026-11-10 21:30:44,43.2,45.0,Basic,North America,Teen,2025-02-14
+SES-10828,USR-1099,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-08-29 08:38:42,35.6,58.0,Premium,Europe,Adult,2025-11-15
+SES-10695,USR-1192,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-10-10 21:07:47,117.9,124.0,Premium,North America,Teen,2025-06-14
+SES-10856,USR-1110,CNT-116,Rogue Protocol,Action,Smart TV,2026-08-19 11:04:07,91.7,132.0,Premium,Asia-Pacific,Teen,2025-12-18
+SES-10042,USR-1272,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-07-16 19:06:50,33.3,48.0,Standard,Europe,Adult,2024-12-01
+SES-10869,USR-1249,CNT-111,Culinary Trails,Documentary,Mobile,2026-01-28 22:46:28,34.2,42.0,Standard,Latin America,Teen,2025-05-19
+SES-10749,USR-1148,CNT-109,Office Chaos,Comedy,Tablet,2026-11-26 15:33:36,14.2,24.0,Premium,Europe,Kids,2023-10-12
+SES-10918,USR-1045,CNT-105,Crown of Ashes,Drama,Mobile,2026-12-11 17:26:51,43.2,62.0,Premium,Latin America,Adult,2025-09-05
+SES-10863,USR-1155,CNT-107,Velocity Strike,Action,Tablet,2026-01-02 19:12:07,127.8,115.0,Standard,North America,Adult,2026-02-20
+SES-10588,USR-1142,CNT-116,Rogue Protocol,Action,Smart TV,2026-05-18 20:25:37,83.6,132.0,Standard,Europe,Adult,2025-12-18
+SES-10544,USR-1072,CNT-118,Midnight Express 99,Thriller,Smart TV,2026-03-18 14:56:40,55.7,49.0,Standard,Latin America,Kids,2025-10-30
+SES-10447,USR-1087,CNT-112,Apex Predators,Action,Smart TV,2026-03-03 18:48:49,49.5,55.0,Standard,Latin America,Teen,2026-03-11
+SES-10448,USR-1223,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-06-06 17:30:24,30.7,50.0,Premium,North America,Adult,2026-05-01
+SES-10350,USR-1202,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-08-09 07:42:08,40.2,52.0,Premium,Asia-Pacific,Adult,2026-01-10
+SES-10046,USR-1050,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-05-25 21:35:03,30.6,65.0,Premium,North America,Adult,2026-01-25
+SES-10957,USR-1074,CNT-108,Paper Hearts,Drama,Tablet,2026-09-27 19:06:47,37.0,45.0,Standard,Latin America,Adult,2025-02-14
+SES-10109,USR-1235,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-03-20 06:12:56,50.8,58.0,Premium,North America,Adult,2025-11-15
+SES-10618,USR-1167,CNT-114,Golden Hour,Drama,Smart TV,2026-07-09 20:28:56,96.0,98.0,Standard,North America,Adult,2024-11-28
+SES-10662,USR-1166,CNT-108,Paper Hearts,Drama,Smart TV,2026-05-06 09:33:42,31.5,45.0,Standard,Europe,Adult,2025-02-14
+SES-10030,USR-1184,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-04-18 12:07:54,38.9,58.0,Basic,Asia-Pacific,Adult,2025-11-15
+SES-10182,USR-1132,CNT-114,Golden Hour,Drama,Mobile,2026-01-06 20:50:18,42.7,98.0,Standard,North America,Adult,2024-11-28
+SES-10622,USR-1203,CNT-105,Crown of Ashes,Drama,Mobile,2026-06-22 20:23:47,47.6,62.0,Standard,Asia-Pacific,Adult,2025-09-05
+SES-10420,USR-1192,CNT-117,Mind of a Champion,Documentary,Mobile,2026-07-20 21:04:19,60.0,90.0,Premium,North America,Teen,2025-07-09
+SES-10635,USR-1221,CNT-116,Rogue Protocol,Action,Smart TV,2026-08-20 13:00:35,78.8,132.0,Standard,North America,Kids,2025-12-18
+SES-10961,USR-1208,CNT-120,Pixel Quest,Comedy,Smart TV,2026-07-18 14:49:29,21.2,22.0,Basic,North America,Adult,2025-04-01
+SES-10105,USR-1241,CNT-101,The Silent Meridian,Sci-Fi,Smart TV,2026-05-31 23:16:47,45.5,58.0,Basic,Latin America,Teen,2025-11-15
+SES-10061,USR-1257,CNT-112,Apex Predators,Action,Laptop/Web,2026-09-17 21:04:25,34.4,55.0,Basic,Latin America,Adult,2026-03-11
+SES-10659,USR-1233,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-09-05 18:46:11,45.7,58.0,Standard,Latin America,Adult,2025-11-15
+SES-10084,USR-1110,CNT-107,Velocity Strike,Action,Smart TV,2026-10-25 18:14:08,81.2,115.0,Premium,Asia-Pacific,Teen,2026-02-20
+SES-10491,USR-1024,CNT-119,Starlight Academy,Drama,Laptop/Web,2026-11-22 20:07:49,32.5,44.0,Standard,North America,Kids,2026-06-15
+SES-10316,USR-1110,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-02-28 22:39:43,32.8,50.0,Premium,Asia-Pacific,Teen,2026-05-01
+SES-10451,USR-1177,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-02-09 16:37:19,38.7,48.0,Basic,North America,Adult,2024-12-01
+SES-10382,USR-1250,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-03-09 20:35:44,29.8,50.0,Standard,Europe,Adult,2026-05-01
+SES-10423,USR-1102,CNT-106,Wild Planet: Deep Blue,Documentary,Tablet,2026-11-16 18:25:40,32.7,48.0,Standard,North America,Adult,2024-12-01
+SES-10497,USR-1212,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-12-11 20:19:53,19.5,50.0,Basic,North America,Adult,2026-05-01
+SES-10934,USR-1139,CNT-114,Golden Hour,Drama,Smart TV,2026-09-25 16:34:37,33.0,98.0,Basic,North America,Adult,2024-11-28
+SES-10740,USR-1143,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-08-05 21:13:03,52.2,50.0,Standard,North America,Teen,2026-05-01
+SES-10524,USR-1218,CNT-117,Mind of a Champion,Documentary,Tablet,2026-03-21 18:44:56,78.9,90.0,Basic,Latin America,Adult,2025-07-09
+SES-10446,USR-1091,CNT-106,Wild Planet: Deep Blue,Documentary,Laptop/Web,2026-01-23 00:17:13,43.2,48.0,Premium,North America,Adult,2024-12-01
+SES-10664,USR-1199,CNT-114,Golden Hour,Drama,Smart TV,2026-07-24 19:37:16,68.6,98.0,Standard,Latin America,Adult,2024-11-28
+SES-10001,USR-1174,CNT-113,Echoes in Time,Sci-Fi,Laptop/Web,2026-06-04 19:54:21,43.0,50.0,Standard,Latin America,Adult,2026-05-01
+SES-10780,USR-1119,CNT-119,Starlight Academy,Drama,Tablet,2026-02-25 21:39:16,39.1,44.0,Premium,North America,Kids,2026-06-15
+SES-10967,USR-1017,CNT-120,Pixel Quest,Comedy,Smart TV,2026-12-08 22:24:28,14.8,22.0,Standard,Europe,Adult,2025-04-01
+SES-10627,USR-1200,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-04-07 20:28:40,28.9,48.0,Standard,North America,Kids,2024-12-01
+SES-10458,USR-1228,CNT-108,Paper Hearts,Drama,Smart TV,2026-08-01 13:44:09,26.7,45.0,Basic,North America,Adult,2025-02-14
+SES-10489,USR-1210,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-08-26 12:07:59,32.1,28.0,Basic,Europe,Teen,2024-08-22
+SES-10089,USR-1230,CNT-105,Crown of Ashes,Drama,Mobile,2026-04-03 15:51:50,32.1,62.0,Standard,North America,Adult,2025-09-05
+SES-10484,USR-1156,CNT-118,Midnight Express 99,Thriller,Tablet,2026-08-07 12:42:29,38.7,49.0,Basic,North America,Adult,2025-10-30
+SES-10461,USR-1055,CNT-110,The Last Cipher,Thriller,Mobile,2026-08-25 12:16:53,125.5,110.0,Basic,Latin America,Teen,2026-04-03
+SES-10078,USR-1145,CNT-108,Paper Hearts,Drama,Laptop/Web,2026-10-28 15:38:03,30.1,45.0,Basic,Latin America,Adult,2025-02-14
+SES-10269,USR-1229,CNT-108,Paper Hearts,Drama,Mobile,2026-06-29 20:37:44,24.3,45.0,Basic,Europe,Adult,2025-02-14
+SES-10124,USR-1252,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-02-22 21:28:11,50.0,124.0,Standard,Latin America,Adult,2025-06-14
+SES-10298,USR-1031,CNT-120,Pixel Quest,Comedy,Smart TV,2026-12-03 19:44:55,19.5,22.0,Basic,Asia-Pacific,Teen,2025-04-01
+SES-10882,USR-1232,CNT-110,The Last Cipher,Thriller,Laptop/Web,2026-02-02 19:00:44,67.4,110.0,Premium,Asia-Pacific,Adult,2026-04-03
+SES-10096,USR-1258,CNT-108,Paper Hearts,Drama,Smart TV,2026-05-30 23:23:14,22.4,45.0,Basic,North America,Adult,2025-02-14
+SES-10734,USR-1194,CNT-111,Culinary Trails,Documentary,Mobile,2026-01-18 20:58:21,9.4,42.0,Premium,North America,Teen,2025-05-19
+SES-10012,USR-1184,CNT-112,Apex Predators,Action,Smart TV,2026-09-29 14:53:42,39.5,55.0,Basic,Asia-Pacific,Adult,2026-03-11
+SES-10115,USR-1093,CNT-111,Culinary Trails,Documentary,Smart TV,2026-05-05 09:20:42,32.7,42.0,Basic,Europe,Adult,2025-05-19
+SES-10844,USR-1149,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-03-10 19:24:42,45.2,50.0,Premium,Asia-Pacific,Adult,2026-05-01
+SES-10429,USR-1130,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-04-29 20:45:41,52.6,50.0,Standard,Latin America,Adult,2026-05-01
+SES-10258,USR-1204,CNT-120,Pixel Quest,Comedy,Tablet,2026-04-24 20:40:31,12.5,22.0,Basic,Asia-Pacific,Adult,2025-04-01
+SES-10732,USR-1084,CNT-114,Golden Hour,Drama,Mobile,2026-02-17 08:45:28,39.7,98.0,Standard,North America,Teen,2024-11-28
+SES-10765,USR-1020,CNT-116,Rogue Protocol,Action,Mobile,2026-02-05 17:01:51,123.7,132.0,Premium,North America,Adult,2025-12-18
+SES-10353,USR-1056,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-03-05 17:20:26,125.1,124.0,Basic,North America,Adult,2025-06-14
+SES-10971,USR-1241,CNT-110,The Last Cipher,Thriller,Smart TV,2026-11-28 11:03:25,93.3,110.0,Basic,Latin America,Teen,2026-04-03
+SES-10774,USR-1164,CNT-105,Crown of Ashes,Drama,Smart TV,2026-10-01 21:36:15,64.1,62.0,Standard,North America,Adult,2025-09-05
+SES-10691,USR-1125,CNT-102,Shadows of Mumbai,Thriller,Mobile,2026-10-29 17:43:59,29.1,52.0,Premium,Asia-Pacific,Adult,2026-01-10
+SES-10923,USR-1103,CNT-104,Beyond the Orbit,Sci-Fi,Laptop/Web,2026-05-29 14:31:02,95.7,124.0,Standard,Latin America,Teen,2025-06-14
+SES-10791,USR-1001,CNT-115,Standup Live: Unfiltered,Comedy,Smart TV,2026-09-14 10:34:18,59.4,65.0,Standard,North America,Adult,2026-01-25
+SES-10532,USR-1280,CNT-106,Wild Planet: Deep Blue,Documentary,Tablet,2026-09-04 10:43:56,16.4,48.0,Basic,Europe,Kids,2024-12-01
+SES-10868,USR-1023,CNT-102,Shadows of Mumbai,Thriller,Laptop/Web,2026-01-21 22:11:10,42.7,52.0,Basic,North America,Adult,2026-01-10
+SES-10170,USR-1022,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-10-05 08:59:28,22.2,48.0,Standard,Asia-Pacific,Teen,2024-12-01
+SES-10240,USR-1162,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-03-22 19:48:52,50.1,58.0,Premium,Asia-Pacific,Kids,2025-11-15
+SES-10278,USR-1033,CNT-112,Apex Predators,Action,Smart TV,2026-11-07 21:11:23,37.8,55.0,Premium,Europe,Kids,2026-03-11
+SES-10161,USR-1195,CNT-103,Laugh Track City,Comedy,Smart TV,2026-09-22 13:36:44,17.0,28.0,Premium,North America,Teen,2024-08-22
+SES-10074,USR-1197,CNT-109,Office Chaos,Comedy,Smart TV,2026-08-04 22:47:57,27.9,24.0,Standard,North America,Teen,2023-10-12
+SES-10530,USR-1155,CNT-113,Echoes in Time,Sci-Fi,Smart TV,2026-04-20 20:28:24,31.1,50.0,Standard,North America,Adult,2026-05-01
+SES-10063,USR-1208,CNT-114,Golden Hour,Drama,Tablet,2026-06-12 14:25:01,46.5,98.0,Basic,North America,Adult,2024-11-28
+SES-10762,USR-1200,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-02-15 21:48:19,84.4,124.0,Standard,North America,Kids,2025-06-14
+SES-10493,USR-1025,CNT-112,Apex Predators,Action,Mobile,2026-06-18 21:30:59,,55.0,Premium,North America,Adult,2026-03-11
+SES-10741,USR-1029,CNT-113,Echoes in Time,Sci-Fi,Mobile,2026-01-15 10:02:42,9.5,50.0,Standard,North America,Kids,2026-05-01
+SES-10751,USR-1253,CNT-117,Mind of a Champion,Documentary,Tablet,2026-12-10 19:45:18,46.7,90.0,Standard,Europe,Adult,2025-07-09
+SES-10742,USR-1153,CNT-107,Velocity Strike,Action,Smart TV,2026-02-04 06:26:11,61.9,115.0,Premium,Europe,Adult,2026-02-20
+SES-10831,USR-1057,CNT-114,Golden Hour,Drama,Smart TV,2026-04-09 14:42:59,51.4,98.0,Basic,North America,Kids,2024-11-28
+SES-10796,USR-1057,CNT-118,Midnight Express 99,Thriller,Mobile,2026-12-03 03:27:44,44.8,49.0,Basic,North America,Kids,2025-10-30
+SES-10048,USR-1027,CNT-120,Pixel Quest,Comedy,Mobile,2026-08-22 15:06:36,20.1,22.0,Standard,North America,Adult,2025-04-01
+SES-10763,USR-1162,CNT-114,Golden Hour,Drama,Smart TV,2026-04-16 17:31:56,122.5,98.0,Premium,Asia-Pacific,Kids,2024-11-28
+SES-10592,USR-1258,CNT-106,Wild Planet: Deep Blue,Documentary,Mobile,2026-02-15 21:16:56,25.5,48.0,Basic,North America,Adult,2024-12-01
+SES-10808,USR-1277,CNT-116,Rogue Protocol,Action,Mobile,2026-05-02 19:57:21,70.0,132.0,Standard,Asia-Pacific,Teen,2025-12-18
+SES-10977,USR-1217,CNT-112,Apex Predators,Action,Mobile,2026-06-13 14:44:30,29.5,55.0,Standard,Europe,Adult,2026-03-11
+SES-10506,USR-1115,CNT-115,Standup Live: Unfiltered,Comedy,Laptop/Web,2026-08-06 16:32:50,40.5,65.0,Basic,North America,Adult,2026-01-25
+SES-10021,USR-1204,CNT-120,Pixel Quest,Comedy,Smart TV,2026-11-09 19:05:50,25.1,22.0,Basic,Asia-Pacific,Adult,2025-04-01
+SES-10969,USR-1156,CNT-118,Midnight Express 99,Thriller,Mobile,2026-03-05 18:08:19,31.4,49.0,Basic,North America,Adult,2025-10-30
+SES-10425,USR-1180,CNT-107,Velocity Strike,Action,Mobile,2026-11-22 22:47:53,93.3,115.0,Standard,Asia-Pacific,Adult,2026-02-20
+SES-10653,USR-1174,CNT-119,Starlight Academy,Drama,Mobile,2026-10-22 19:03:22,25.6,44.0,Standard,Latin America,Adult,2026-06-15
+SES-10193,USR-1267,CNT-109,Office Chaos,Comedy,Smart TV,2026-09-22 12:37:31,20.8,24.0,Standard,Asia-Pacific,Adult,2023-10-12
+SES-10643,USR-1191,CNT-109,Office Chaos,Comedy,Laptop/Web,2026-11-04 04:05:53,16.3,24.0,Premium,Europe,Teen,2023-10-12
+SES-10216,USR-1021,CNT-118,Midnight Express 99,Thriller,Mobile,2026-03-15 21:37:46,41.1,49.0,Premium,Asia-Pacific,Adult,2025-10-30
+SES-10245,USR-1140,CNT-116,Rogue Protocol,Action,Tablet,2026-06-24 18:22:35,59.7,132.0,Standard,Asia-Pacific,Adult,2025-12-18
+SES-10364,USR-1196,CNT-114,Golden Hour,Drama,Smart TV,2026-03-09 16:58:11,89.0,98.0,Basic,Europe,Adult,2024-11-28
+SES-10060,USR-1004,CNT-110,The Last Cipher,Thriller,Mobile,2026-06-17 11:24:34,98.3,110.0,Basic,North America,Adult,2026-04-03
+SES-10222,USR-1190,CNT-106,Wild Planet: Deep Blue,Documentary,Smart TV,2026-01-18 19:14:47,19.6,48.0,Premium,Asia-Pacific,Teen,2024-12-01
+SES-10177,USR-1020,CNT-119,Starlight Academy,Drama,Tablet,2026-03-09 17:53:11,32.7,44.0,Premium,North America,Adult,2026-06-15
+SES-10450,USR-1272,CNT-104,Beyond the Orbit,Sci-Fi,Smart TV,2026-09-20 00:46:15,72.8,124.0,Standard,Europe,Adult,2025-06-14
+SES-10056,USR-1140,CNT-109,Office Chaos,Comedy,Smart TV,2026-06-14 18:28:26,24.6,24.0,Standard,Asia-Pacific,Adult,2023-10-12
+SES-10804,USR-1257,CNT-105,Crown of Ashes,Drama,Mobile,2026-08-01 19:02:02,33.1,62.0,Basic,Latin America,Adult,2025-09-05
+SES-10255,USR-1235,CNT-103,Laugh Track City,Comedy,Laptop/Web,2026-04-29 00:25:21,10.5,28.0,Premium,North America,Adult,2024-08-22
+SES-10920,USR-1045,CNT-103,Laugh Track City,Comedy,Tablet,2026-04-28 18:55:33,22.0,28.0,Premium,Latin America,Adult,2024-08-22
+SES-10386,USR-1054,CNT-119,Starlight Academy,Drama,Smart TV,2026-02-24 15:04:15,37.5,44.0,Basic,North America,Adult,2026-06-15
+SES-10949,USR-1051,CNT-119,Starlight Academy,Drama,Mobile,2026-07-15 21:30:23,28.1,44.0,Premium,Asia-Pacific,Adult,2026-06-15
+SES-10198,USR-1210,CNT-104,Beyond the Orbit,Sci-Fi,Tablet,2026-02-22 20:46:41,96.3,124.0,Basic,Europe,Teen,2025-06-14
+SES-10069,USR-1039,CNT-104,Beyond the Orbit,Sci-Fi,Mobile,2026-10-28 19:29:48,91.8,124.0,Premium,Asia-Pacific,Adult,2025-06-14
+SES-10723,USR-1195,CNT-115,Standup Live: Unfiltered,Comedy,Mobile,2026-06-03 19:47:36,20.3,65.0,Premium,North America,Teen,2026-01-25
+SES-10745,USR-1189,CNT-119,Starlight Academy,Drama,Mobile,2026-11-15 07:27:53,34.3,44.0,Premium,Asia-Pacific,Adult,2026-06-15
+SES-10714,USR-1163,CNT-102,Shadows of Mumbai,Thriller,Smart TV,2026-07-26 22:07:11,47.2,52.0,Standard,Asia-Pacific,Adult,2026-01-10
+SES-10169,USR-1279,CNT-108,Paper Hearts,Drama,Smart TV,2026-06-03 21:49:51,34.5,45.0,Premium,Europe,Adult,2025-02-14
+SES-10186,USR-1155,CNT-112,Apex Predators,Action,Mobile,2026-08-11 00:41:23,45.6,55.0,Standard,North America,Adult,2026-03-11
+SES-10036,USR-1166,CNT-101,The Silent Meridian,Sci-Fi,Mobile,2026-04-14 06:47:26,20.0,58.0,Standard,Europe,Adult,2025-11-15
+SES-10642,USR-1078,CNT-101,The Silent Meridian,Sci-Fi,Laptop/Web,2026-03-26 15:19:50,66.2,58.0,Basic,Europe,Adult,2025-11-15
